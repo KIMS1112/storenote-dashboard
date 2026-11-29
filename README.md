@@ -25,13 +25,19 @@ dashboard/
 ```
 
 ## 데이터 갱신 방법
-
 1. `data.json`의 `meta.updated_at`, `meta.updated_label`, `meta.data_version`을 갱신합니다.
 2. `kpis`, `alerts`, `timeline`, `channels[]`의 수치·문구를 실제 확인된 값으로 바꿉니다.
    - `channels[].progress`는 0~100 정수, `progress_basis`에 그 근거를 한 줄로 적습니다.
    - `status`는 `operating` · `preparing` · `waiting` 중 하나입니다.
    - `next[].owner`는 `파인` 또는 `보현님`.
 3. push하면 GitHub Pages가 1~2분 안에 새로 배포합니다.
+
+### 화면 규칙 (2026-11-29 v2 개편)
+
+- **첫 화면은 숫자·그래프 중심**입니다: KPI 4장 → 블로그 방문자·조회수 추이 → 쿠팡 광고 일별(노출·클릭·광고비) → 수익 파이프라인 → 상품 판매가 → 지금 확인할 일 → 최근 동기화 → 채널 준비도.
+- 긴 설명은 기본 화면에 펼치지 않습니다. `detail`·`note` 같은 문단은 `details.more`(＋자세히)로 접히고, 표는 `details.fold`로 접힙니다.
+- `alerts`·`updates`의 `title`은 한 줄(20자 안팎), `detail`은 한 문장으로 씁니다. 화면은 `title`을 굵게, `detail`을 1~2줄로 자동 클램프합니다.
+- 새 블록(`coupang_ads`·`revenue_pipeline`)이 없어도 화면이 깨지지 않게 `app.js`가 먼저 유무를 확인합니다. 정기 동기화는 위 표의 기존 키만 고치면 됩니다.
 
 ### 판매 연동 · 방문자/수익 · 제철 족보 블록 (2026-11-19 추가)
 
@@ -40,7 +46,9 @@ dashboard/
 | `sync` | 판매 패널 상단 칩 | `last_synced_label`(마지막 동기화 시각), `schedule`, `sources`(조회한 화면과 시각) |
 | `sales` | 통합·과일 채널의 **판매계정 연동 · 판매 알림** 패널 | `new_orders_total`, `alert.level`(`idle`/`live`), `alert.badge`, `accounts[]`(주문·매출·상품상태) |
 | `blog_stats` | **블로그 방문자 추이 · 예상수익 추이** 차트 | `labels`(14일), `visitors.values`, `views.values`, `revenue.sources[]`(애드포스트·쇼핑커넥트 일별, 집계 전 날은 `null`) |
-| `updates` | **최신 진행 현황** 목록 | `time`, `channel`, `state`(`done`/`waiting`/`scheduled`), `title`, `detail` |
+| `updates` | **최근 동기화** 목록 (통합 화면) | `time`, `channel`, `state`(`done`/`waiting`/`scheduled`), `title`, `detail`. 화면은 최신 4건만 펼치고 나머지는 접습니다 |
+| `coupang_ads` | **쿠팡 광고 성과** 카드 (통합 화면) | `labels`(기간 일자), `impressions`·`clicks`·`spend`(일별 배열), `totals`(`impressions`·`clicks`·`spend`·`ctr`·`conversions`), `caption`, `note`. 일별 자료가 없으면 `fruitAutomation.adSpend.total`로 누계만 표시합니다 |
+| `revenue_pipeline` | **수익 파이프라인** 카드 (통합 화면) | `items[]`(`label`·`value`·`state`=`실현`/`대기`/`매출`·`color`·`note`), `note`. 값은 원 단위 정수 |
 | `fruit_calendar` | **1년 제철 과일 족보 · 시기별 소싱 추천** (통합·과일 채널) | `months[]`(1~12월: `items`·`supply`·`peak`·`todo`·`prep`·`watch`), `rule`, `supplier_note`, `basis`. 강조 월은 화면을 연 날짜로 자동 계산 |
 | `fruitAutomation` | 과일 채널의 **과일 자동발주 · 순수익** 패널 | `engine`(엔진 버전·조회 기간·카탈로그 SKU 수·`sources[]` 연동 상태), `kpi`(이번 달 주문·매출·도매원가·수수료·광고비·순수익·마진율), `suppliers[]`(도매처별 집계), `skuMatch[]`, `simulation[]`(품목×채널 예상 마진), `monthly[]`, `recentOrders[]`, `adSpend`, `pending[]`, `notes[]`. **`work/fruit_automation/sync_orders.py --sync-dashboard` 가 생성합니다 — 손으로 고치지 않습니다.** |
 | `radar` | **수익화 레이더** (`#/radar`, 통합 화면 요약) | `items[]`: `type`(`brand`/`cpa`/`clip`/`fruit`/`support`)·`title`·`org`·`deadline`(YYYY-MM-DD, 없으면 상시)·`window`·`reward`·`reward_value`·`state`(`decide`/`running`/`open`/`soon`)·`status`·`owner`·`action`·`note`·`link`·`priority`. D-day는 저장하지 않고 **화면을 연 날짜로 자동 계산** |

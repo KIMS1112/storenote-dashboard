@@ -1092,3 +1092,173 @@ main {
   .fsrc-time { display: none; }
   .f-inner { padding: 10px; }
 }
+
+/* =====================================================================
+   v2 (2026-11-29) — 그래프 중심 개편
+   원칙: 숫자·그래프 먼저, 설명 문단은 details로 접기
+   ===================================================================== */
+.v2-head { margin-bottom: 16px; }
+.v2-head h1 { font-size: 24px; }
+.v2-head p { font-size: 12.5px; margin-top: 5px; }
+.ph-main { min-width: 0; }
+.v2-block { margin-bottom: var(--gap); }
+.grid > .panel, .v2-row > .panel { margin-bottom: 0; }
+.v2-row { align-items: stretch; }
+
+/* 요약 3칸 */
+.stat-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0 0 12px; }
+.ss-cell { min-width: 0; background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; }
+.ss-cell span { display: block; font-size: 10.5px; color: var(--muted); font-weight: 600; letter-spacing: .01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ss-cell b { display: block; margin-top: 1px; font-size: 16px; font-weight: 760; letter-spacing: -.02em; line-height: 1.2; }
+.ss-cell b small { font-size: 10px; font-weight: 600; color: var(--muted); margin-left: 2px; letter-spacing: 0; }
+
+/* 일별 미니 막대 3줄 */
+.mini-rows { display: flex; flex-direction: column; }
+.mini-row { display: grid; grid-template-columns: 42px minmax(0, 1fr) 64px; align-items: center; gap: 8px; padding: 5px 0; border-top: 1px dashed #eef1f6; }
+.mini-row:first-child { border-top: 0; }
+.mr-label { font-size: 11px; font-weight: 700; color: var(--ink-2); }
+.mr-chart { min-width: 0; display: block; }
+.mr-chart .mr-svg { width: 100%; height: auto; display: block; }
+.mr-value { text-align: right; font-size: 12.5px; font-weight: 750; font-variant-numeric: tabular-nums; line-height: 1.15; }
+.mr-value small { display: block; font-size: 9.5px; font-weight: 600; color: var(--muted-2); }
+
+/* 가로 막대(수익 파이프라인) */
+.hbars { display: flex; flex-direction: column; gap: 9px; }
+.hb-row { display: grid; grid-template-columns: 94px minmax(0, 1fr) 80px; gap: 10px; align-items: center; }
+.hb-label { font-size: 11.5px; font-weight: 650; color: var(--ink-2); min-width: 0; }
+.hb-label small { display: block; font-size: 9.5px; font-weight: 600; color: var(--muted-2); }
+.hb-track { height: 11px; border-radius: 999px; background: #eef1f6; overflow: hidden; }
+.hb-fill { display: block; height: 100%; border-radius: 999px; min-width: 2px; }
+.hb-value { text-align: right; font-size: 12.5px; font-weight: 750; font-variant-numeric: tabular-nums; }
+.rev-sum { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 13px; }
+.rev-sum > div { background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 8px 11px; }
+.rev-sum span { display: block; font-size: 10.5px; color: var(--muted); font-weight: 600; }
+.rev-sum b { font-size: 19px; font-weight: 770; letter-spacing: -.03em; line-height: 1.25; }
+.rev-sum b small { font-size: 10px; color: var(--muted); font-weight: 600; margin-left: 2px; }
+.rev-sum b.pend { color: #b45309; }
+
+/* 상품 표 */
+.p-tag.cp { background: #ffedd5; color: #c2410c; }
+.p-table-v2 td { padding: 8px 6px; }
+.p-table-v2 .p-name b { font-size: 12.2px; }
+.p-spec { color: var(--muted); font-size: 10.8px; }
+
+/* 지금 확인할 일 */
+.al-list { display: flex; flex-direction: column; }
+.al-row { display: grid; grid-template-columns: 42px minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 10px 2px; border-bottom: 1px solid #f1f4f8; }
+.al-row:last-child { border-bottom: 0; }
+.al-row:hover .al-body b { color: var(--brand); }
+.al-prio { justify-self: start; font-size: 9.6px; font-weight: 750; padding: 2px 7px; border-radius: 999px; background: #f1f5f9; color: #475569; white-space: nowrap; }
+.al-prio.now { background: #fff1f2; color: #be123c; }
+.al-prio.today { background: #fffbeb; color: #b45309; }
+.al-prio.decide { background: #eff6ff; color: #1d4ed8; }
+.al-body { min-width: 0; }
+.al-body b { display: block; font-size: 12.7px; font-weight: 700; letter-spacing: -.01em; color: var(--ink); }
+.al-body span { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; font-size: 11px; color: var(--muted); line-height: 1.45; }
+.al-ch { display: inline-flex; align-items: center; gap: 5px; font-size: 9.8px; color: var(--muted-2); white-space: nowrap; }
+.al-ch i { width: 6px; height: 6px; border-radius: 2px; }
+
+/* 최근 동기화 */
+.up-list { display: flex; flex-direction: column; }
+.up-row { display: grid; grid-template-columns: 68px 7px minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 8px 0; border-bottom: 1px solid #f1f4f8; }
+.up-row:last-child { border-bottom: 0; }
+.up-time { font-size: 10.4px; color: var(--muted-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.up-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--c); }
+.up-body { min-width: 0; }
+.up-body b { display: block; font-size: 12.2px; font-weight: 650; letter-spacing: -.01em; }
+.up-body span { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; font-size: 10.8px; color: var(--muted); line-height: 1.4; }
+
+/* 접기(details) */
+details.more { margin-top: 5px; }
+details.more > summary { display: inline-flex; align-items: center; gap: 4px; cursor: pointer; list-style: none; font-size: 10.6px; font-weight: 600; color: var(--muted-2); }
+details.more > summary::-webkit-details-marker { display: none; }
+details.more > summary::before { content: "＋"; font-size: 9px; }
+details.more[open] > summary { color: var(--ink-2); }
+details.more[open] > summary::before { content: "−"; }
+details.more > p { margin: 5px 0 0; font-size: 11.3px; color: var(--muted); line-height: 1.6; word-break: break-word; }
+details.more > .note-list { margin-top: 6px; }
+details.more > .up-list { margin-top: 6px; }
+details.fold { margin-top: 12px; border-top: 1px solid var(--line); }
+details.fold > summary { display: flex; align-items: center; gap: 6px; cursor: pointer; list-style: none; padding: 10px 0 2px; font-size: 11.6px; font-weight: 650; color: var(--ink-2); }
+details.fold > summary::-webkit-details-marker { display: none; }
+details.fold > summary::before { content: "▸"; color: var(--muted-2); font-size: 10px; }
+details.fold[open] > summary::before { content: "▾"; }
+details.fold .p-table-wrap { margin-top: 8px; }
+
+/* 과일: 예상 마진율 막대 */
+.sim-chart { display: flex; flex-direction: column; gap: 5px; margin: 2px 0 4px; }
+.sim-row { display: grid; grid-template-columns: 122px minmax(0, 1fr) 54px; gap: 10px; align-items: center; }
+.sim-name { min-width: 0; font-size: 11.3px; font-weight: 650; color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sim-name small { font-size: 9.5px; color: var(--muted-2); font-weight: 600; margin-left: 4px; }
+.sim-bars { display: flex; flex-direction: column; gap: 2px; }
+.sim-bar { display: block; height: 5px; border-radius: 999px; min-width: 1px; }
+.sim-bar.cp { background: #f97316; opacity: .9; }
+.sim-bar.ss { background: #03c75a; opacity: .9; }
+.sim-val { text-align: right; font-size: 11.4px; font-weight: 750; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.sim-val small { display: block; font-size: 9.4px; color: var(--muted-2); font-weight: 600; }
+
+/* 과일: 연동 상태 한 줄 */
+.fsrc { display: flex; flex-direction: column; }
+.fsrc-line { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 8px 0; border-bottom: 1px solid #f1f4f8; }
+.fsrc-line:last-child { border-bottom: 0; }
+.fsrc-line b { font-size: 11.8px; font-weight: 650; }
+.fsrc-line > details.more { margin: 0 0 0 auto; }
+
+/* 판매 계정 한 줄 */
+.acct-grid { display: flex; flex-direction: column; }
+.acct-line { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 9px 2px; border-bottom: 1px solid #f1f4f8; }
+.acct-line:last-child { border-bottom: 0; }
+.acct-line .acct-mark { flex: none; width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; color: #fff; font-size: 11.5px; font-weight: 750; }
+.acct-id { min-width: 0; }
+.acct-id b { display: block; font-size: 12.6px; font-weight: 700; line-height: 1.25; }
+.acct-id span { display: block; font-size: 10.2px; color: var(--muted-2); }
+.acct-nums { display: flex; gap: 12px; margin-left: auto; flex-wrap: wrap; }
+.acct-nums span { font-size: 10.4px; color: var(--muted); }
+.acct-nums b { font-size: 12.2px; color: var(--ink); margin-left: 3px; font-variant-numeric: tabular-nums; }
+
+/* 채널 상세: 수익 칸 안 접기 */
+.rev-cell details.more { margin: 0; }
+
+@media (max-width: 1080px) {
+  .sim-row { grid-template-columns: 108px minmax(0, 1fr) 50px; }
+}
+@media (max-width: 720px) {
+  .v2-head h1 { font-size: 21px; }
+  .stat-strip { gap: 6px; margin-bottom: 10px; }
+  .ss-cell { padding: 7px 8px; }
+  .ss-cell b { font-size: 14px; }
+  .mini-row { grid-template-columns: 32px minmax(0, 1fr) 56px; gap: 6px; padding: 4px 0; }
+  .mr-value { font-size: 11.5px; }
+  .hb-row { grid-template-columns: 72px minmax(0, 1fr) 66px; gap: 8px; }
+  .rev-sum b { font-size: 17px; }
+  .al-row { grid-template-columns: 40px minmax(0, 1fr); row-gap: 2px; }
+  .al-ch { display: none; }
+  .up-row { grid-template-columns: 58px 7px minmax(0, 1fr); }
+  .up-row .upd-state { display: none; }
+  .up-body span { -webkit-line-clamp: 2; }
+  .sim-row { grid-template-columns: 88px minmax(0, 1fr) 44px; gap: 7px; }
+  .sim-name { font-size: 10.6px; }
+  .acct-nums { margin-left: 0; width: 100%; gap: 8px 12px; }
+  .p-table-v2 td { padding: 7px 5px; }
+}
+
+/* v2 미세 조정 */
+.row-state { display: inline-flex; align-items: center; gap: 5px; font-size: 10.6px; font-weight: 600; color: var(--muted); white-space: nowrap; }
+.row-state i { width: 6px; height: 6px; border-radius: 50%; }
+.al-body span { -webkit-line-clamp: 2; }
+@media (max-width: 1180px) {
+  .row-item .row-state { display: none; }
+}
+@media (max-width: 720px) {
+  .p-table-v2 th:nth-child(2), .p-table-v2 td:nth-child(2) { display: none; }
+  .p-table-v2 .p-price { font-size: 11.5px; }
+}
+
+/* 과일 마진 차트: 이름(굵게) + 규격(작게) 두 줄 */
+.sim-name small { display: block; margin-left: 0; line-height: 1.3; }
+.sim-row { grid-template-columns: 118px minmax(0, 1fr) 54px; }
+@media (max-width: 720px) {
+  .sim-row { grid-template-columns: 92px minmax(0, 1fr) 46px; }
+  .sim-name { font-size: 10.4px; }
+  .sim-name small { font-size: 9.2px; }
+}
