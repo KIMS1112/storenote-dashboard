@@ -2337,7 +2337,7 @@
     ]
   },
   "fruitAutomation": {
-    "updatedAt": "2026-11-30 14:52",
+    "updatedAt": "2026-11-30 22:58",
     "engine": {
       "script": "work/fruit_automation/sync_orders.py",
       "version": "2.0.0",
@@ -2359,8 +2359,8 @@
           "label": "쿠팡",
           "status": "blocked",
           "code": "FORBIDDEN",
-          "detail": "HTTP 403 · Your ip address 54.213.229.107 is not allowed for this request. If you need service access, please contact the Coupang seller call center. (Tel: +82-1600-9879, Email: openapisupport@coupang.com) 호출 IP 가 허용 목록에 없습니다 — 쿠팡 윙 > 판매자정보 > OpenAPI 에서 이 서버 IP 를 등록해야 조회됩니다.",
-          "checkedAt": "2026-11-30 14:52"
+          "detail": "HTTP 403 · Your ip address 44.244.0.93 is not allowed for this request. If you need service access, please contact the Coupang seller call center. (Tel: +82-1600-9879, Email: openapisupport@coupang.com) 호출 IP 가 허용 목록에 없습니다 — 쿠팡 윙 > 판매자정보 > OpenAPI 에서 이 서버 IP 를 등록해야 조회됩니다.",
+          "checkedAt": "2026-11-30 22:58"
         },
         {
           "channel": "smartstore",
@@ -2369,7 +2369,7 @@
           "status": "blocked",
           "code": "GW.IP_NOT_ALLOWED",
           "detail": "HTTP 403 · 호출이 허용되지 않은 IP입니다. 호출 IP 가 허용 목록에 없습니다 — 네이버 커머스 API 센터에서 이 서버 IP 를 등록해야 조회됩니다.",
-          "checkedAt": "2026-11-30 14:52"
+          "checkedAt": "2026-11-30 22:58"
         },
         {
           "channel": "manual",
@@ -2378,7 +2378,7 @@
           "status": "ok",
           "code": "local",
           "detail": "orders_manual.json 4건 (스마트스토어 4 · 쿠팡 0)",
-          "checkedAt": "2026-11-30 14:52",
+          "checkedAt": "2026-11-30 22:58",
           "orderLines": 4
         }
       ],
