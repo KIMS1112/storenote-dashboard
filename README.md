@@ -32,6 +32,21 @@ dashboard/
    - `next[].owner`는 `파인` 또는 `보현님`.
 3. push하면 GitHub Pages가 1~2분 안에 새로 배포합니다.
 
+### 화면 규칙 (2026-11-30 v3)
+
+- **첫 화면 순서**: 12/21 매출 목표 → KPI 4장 → **상품 카드(썸네일·판매 링크)** → 채널별 오늘·바로가기 → 오늘 한 일 → 수익 파이프라인 → 상품별 마진율 → 블로그 추이 → 쿠팡 광고 → 지금 확인할 일 → 최근 동기화 → 레이더·제철.
+- 상품 카드를 누르면 스마트스토어·쿠팡 판매페이지가 새 창으로 열립니다. 채널 행의 버튼은 각 채널·게시물·관리 화면으로 바로 이동합니다.
+- 상품 썸네일은 `assets/products/*.jpg`(480×480, 실제 상품 실사)이며 카드에서 `shop_products.items[].img`로 지정합니다.
+
+### v3 추가 블록
+
+| 블록 | 쓰는 곳 | 규칙 |
+|---|---|---|
+| `goal` | **12/21 매출 목표** 진행바 | `label`·`target`(원)·`current`·`current_label`·`days_left`·`per_day`·`period`·`note` |
+| `shop_products` | **상품 · 판매 링크** 카드 그리드 | `items[]`: `key`·`name`·`spec`·`img`(저장소 경로)·`tags[]`·`stock`·`channels[]`(`label`·`price`·`url`) |
+| `channel_actions` | **채널별 오늘 · 바로가기** | `id`·`name`·`accent`·`today`·`detail`·`links[]`(`label`·`url`). 첫 링크가 대표 버튼 |
+| `today_actions` | **오늘 한 일** | `time`·`title`·`detail`·`state`(`done`/`waiting`)·`channel`·`url` |
+
 ### 화면 규칙 (2026-11-29 v2 개편)
 
 - **첫 화면은 숫자·그래프 중심**입니다: KPI 4장 → 블로그 방문자·조회수 추이 → 쿠팡 광고 일별(노출·클릭·광고비) → 수익 파이프라인 → 상품 판매가 → 지금 확인할 일 → 최근 동기화 → 채널 준비도.

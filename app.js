@@ -398,6 +398,7 @@
   function adsCard(d) {
     var a = adsData(d);
     var t = a.totals || {};
+    var today = a.today || null;
     var rows = "";
     if (a.labels && a.labels.length) {
       rows = '<div class="mini-rows">' +
@@ -413,12 +414,47 @@
         '</div>';
     }
     var body = statStrip([
-      statCell("집행", num(t.spend), "원"),
+      statCell("누계 집행", num(t.spend), "원"),
+      statCell("오늘", today ? num(today.spend) : "—", "원"),
       statCell("클릭", num(t.clicks), "회"),
       statCell("CTR", t.ctr == null ? "—" : t.ctr, "%")
     ]) + rows + more(a.note, "집계 기준");
     return openPanel("쿠팡 광고 성과", esc(a.caption || ""),
-      '<span class="chip">전환 ' + num(t.conversions || 0) + '건</span>', body);
+      '<span class="chip' + (today && today.spend > 0 ? " live-chip" : "") + '">오늘 ' + (today ? won(today.spend) : "—") + '원</span>', body);
+  }
+
+  /* 상품별 예상 마진율 — 판매가 대비 순익률 */
+  function marginCard(d) {
+    var fa = d.fruitAutomation;
+    if (!fa || !fa.simulation || !fa.simulation.length) return "";
+    var bySku = {};
+    fa.simulation.forEach(function (r) {
+      var key = r.sku || r.name;
+      if (!bySku[key]) bySku[key] = { name: r.name, unit: r.unit || "", ss: null, cp: null };
+      var v = Math.round(Number(r.marginRate) * 1000) / 10;
+      if (r.channel === "coupang") bySku[key].cp = v; else bySku[key].ss = v;
+    });
+    var rows = Object.keys(bySku).map(function (k) { return bySku[k]; });
+    rows.sort(function (a, b) { return Math.max(b.ss || 0, b.cp || 0) - Math.max(a.ss || 0, a.cp || 0); });
+    var top = rows.slice(0, 8);
+    var max = 1;
+    rows.forEach(function (r) { max = Math.max(max, r.ss || 0, r.cp || 0); });
+    var body = '<div class="mg-list">' + top.map(function (r) {
+      var label = shortFruit(String(r.name).replace(/\s+(\d+(\.\d+)?\s*(kg|g)).*$/i, "")) || r.name;
+      return '<div class="mg-row">' +
+        '<span class="mg-name">' + esc(label) + (r.unit ? '<small>' + esc(r.unit.split("/").pop().trim()) + '</small>' : '') + '</span>' +
+        '<span class="mg-bars">' +
+        '<i class="mg-bar ss" style="width:' + ((r.ss || 0) / max * 100).toFixed(1) + '%" title="스마트스토어 ' + (r.ss == null ? "—" : r.ss + "%") + '"></i>' +
+        '<i class="mg-bar cp" style="width:' + ((r.cp || 0) / max * 100).toFixed(1) + '%" title="쿠팡 ' + (r.cp == null ? "—" : r.cp + "%") + '"></i>' +
+        '</span>' +
+        '<b class="mg-val">' + (r.ss == null ? "—" : r.ss + "%") + '<small>' + (r.cp == null ? "—" : r.cp + "%") + '</small></b></div>';
+    }).join("") + '</div>' +
+      '<div class="chart-legend"><span class="lg"><i style="background:#03c75a"></i>스마트스토어</span>' +
+      '<span class="lg"><i style="background:#f97316"></i>쿠팡</span>' +
+      '<span class="lg muted">오른쪽 작은 숫자 = 쿠팡</span></div>' +
+      '<p class="chart-note">공급가(택배 포함)·수수료 기준 예상치 · 광고비 제외 · 마진 상위 8개</p>';
+    return openPanel("상품별 마진율", "판매가 대비 순익률(예상)",
+      '<span class="chip">' + rows.length + '개 옵션</span>', body, "panel-margin");
   }
 
   function revenueCard(d) {
@@ -524,6 +560,106 @@
       '<span class="chip operating"><span class="d" style="background:#0f9d58"></span>자동 ' + autoOn + '개</span>', body, "v2-block");
   }
 
+  /* ---------------- v3: 목표 · 상품 · 채널 액션 ---------------- */
+  function goalCard(d) {
+    var g = d.goal;
+    if (!g || !g.target) return "";
+    var target = Number(g.target) || 0;
+    var cur = Number(g.current) || 0;
+    var pct = target ? Math.min(100, (cur / target) * 100) : 0;
+    var pctLabel = pct >= 10 ? (Math.round(pct * 10) / 10).toFixed(1) : (Math.round(pct * 100) / 100).toFixed(2);
+    var dd = ddayOf(g.deadline || "2026-12-21");
+    var cells = [
+      { label: "남은 날", value: (g.days_left != null ? g.days_left + "일" : ddayLabel(dd)) },
+      { label: "하루 필요", value: won(g.per_day) + "원" },
+      { label: "실현 수익", value: won(((d.blog_stats || {}).revenue || {}).balance) + "원" },
+      { label: "지급 대기", value: won(((d.revenue_pipeline || {}).items || []).filter(function (x) { return x.state === "대기"; }).reduce(function (a, x) { return a + (Number(x.value) || 0); }, 0)) + "원" }
+    ].map(function (c) {
+      return '<div class="goal-cell"><span>' + esc(c.label) + '</span><b>' + esc(c.value) + '</b></div>';
+    }).join("");
+    var body =
+      '<div class="goal-top"><div class="goal-num"><b>' + won(cur) + '</b><span>원</span>' +
+      '<em>/ ' + won(target) + '원 목표</em></div>' +
+      '<strong>' + pctLabel + '%</strong></div>' +
+      '<div class="goal-track"><i style="width:' + Math.max(pct, 0.6).toFixed(2) + '%"></i></div>' +
+      '<div class="goal-cells">' + cells + '</div>' +
+      (g.note ? '<p class="goal-note">' + esc(g.note) + '</p>' : "");
+    return openPanel(esc(g.label || "목표"), esc(g.period || "") + (dd == null ? "" : " · " + ddayLabel(dd)),
+      '<span class="chip goal-chip">' + esc(g.current_label || "") + '</span>', body, "panel-goal");
+  }
+
+  var CH_COLOR = { "스마트스토어": "#03c75a", "쿠팡": "#f97316" };
+
+  function productsGrid(d) {
+    var sp = d.shop_products;
+    if (!sp || !sp.items || !sp.items.length) return "";
+    var cards = sp.items.map(function (p) {
+      var first = (p.channels || [])[0] || {};
+      var chRows = (p.channels || []).map(function (c) {
+        return '<a class="pc-ch" href="' + esc(c.url) + '" target="_blank" rel="noopener">' +
+          '<i class="pc-dot" style="background:' + esc(CH_COLOR[c.label] || "#94a3b8") + '"></i>' +
+          '<span>' + esc(c.label) + '</span><b>' + esc(c.price) + '</b><em>↗</em></a>';
+      }).join("");
+      var tags = (p.tags || []).map(function (t) {
+        var cls = t.indexOf("신규") === 0 ? "new" : t.indexOf("리뷰") === 0 ? "event" : t.indexOf("재고") === 0 ? "warn" : "iw";
+        return '<span class="pc-tag ' + cls + '">' + esc(t) + '</span>';
+      }).join("");
+      return '<article class="prod-card">' +
+        '<a class="pc-img" href="' + esc(first.url || "#") + '" target="_blank" rel="noopener" aria-label="' + esc(p.name) + ' 판매페이지">' +
+        '<img src="' + esc(p.img) + '" alt="' + esc(p.name) + '" loading="lazy" width="480" height="480">' +
+        '</a>' +
+        '<div class="pc-body"><h3>' + esc(p.name) + '</h3>' +
+        '<p class="pc-spec">' + esc(p.spec) + '</p>' +
+        '<div class="pc-tags">' + tags + '</div>' +
+        '<div class="pc-chs">' + chRows + '</div></div></article>';
+    }).join("");
+    var nSs = 0, nCp = 0;
+    sp.items.forEach(function (p) {
+      (p.channels || []).forEach(function (c) {
+        if (c.label === "스마트스토어") nSs++;
+        if (c.label === "쿠팡") nCp++;
+      });
+    });
+    return openPanel("상품 · 판매 링크", "카드를 누르면 판매페이지가 바로 열립니다",
+      '<span class="chip">스마트스토어 ' + nSs + '</span><span class="chip">쿠팡 ' + nCp + '</span>',
+      '<div class="prod-grid">' + cards + '</div>', "panel-products");
+  }
+
+  function channelActions(d) {
+    var list = d.channel_actions || [];
+    if (!list.length) return "";
+    var rows = list.map(function (c) {
+      var btns = (c.links || []).map(function (l, i) {
+        return '<a class="ca-btn' + (i === 0 ? " primary" : "") + '" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + ' ↗</a>';
+      }).join("");
+      return '<div class="ca-row" style="--c:' + esc(c.accent) + '">' +
+        '<span class="ca-mark"></span>' +
+        '<div class="ca-main"><b>' + esc(c.name) + '</b><span>' + esc(c.today) + '</span>' +
+        (c.detail ? '<small>' + esc(c.detail) + '</small>' : '') + '</div>' +
+        '<div class="ca-btns">' + btns + '</div></div>';
+    }).join("");
+    return openPanel("채널별 오늘 · 바로가기", "채널·게시물·관리 화면으로 바로 이동",
+      '<span class="chip">' + list.length + '개 채널</span>', '<div class="ca-list">' + rows + '</div>', "panel-channels");
+  }
+
+  function todayActions(d) {
+    var list = d.today_actions || [];
+    if (!list.length) return "";
+    var rows = list.map(function (t) {
+      var ch = (d.channels || []).filter(function (x) { return x.id === t.channel; })[0] || {};
+      var done = t.state === "done";
+      var tag = done ? '<span class="ta-state done">완료</span>' : '<span class="ta-state waiting">진행</span>';
+      var inner = '<span class="ta-time">' + esc(t.time) + '</span>' +
+        '<span class="ta-dot" style="background:' + esc(ch.accent || "#94a3b8") + '"></span>' +
+        '<span class="ta-body"><b>' + esc(t.title) + '</b><span>' + esc(t.detail) + '</span></span>' + tag +
+        (t.url ? '<span class="ta-go">↗</span>' : "");
+      return t.url ? '<a class="ta-row" href="' + esc(t.url) + '" target="_blank" rel="noopener">' + inner + '</a>'
+        : '<div class="ta-row">' + inner + '</div>';
+    }).join("");
+    return openPanel("오늘 한 일", "신상품 · 리뷰 이벤트 · 게시물",
+      '<span class="chip">' + list.length + '건</span>', '<div class="ta-list">' + rows + '</div>');
+  }
+
   function renderOverview() {
     var d = state.data;
     var orders = (d.sales && d.sales.new_orders_total) || 0;
@@ -535,11 +671,14 @@
       '<div class="page-eyebrow"><span class="live"></span>통합 대시보드 · ' + esc(dayLabel(syncISO(d))) + '</div>' +
       '<h1>수익 한눈에</h1>' +
       '<p>' + esc(line) + '</p></div>' +
+      goalCard(d) +
       kpiGrid(d) +
+      productsGrid(d) +
+      '<div class="grid grid-2 v2-row">' + channelActions(d) + todayActions(d) + '</div>' +
+      '<div class="grid grid-2 v2-row">' + revenueCard(d) + marginCard(d) + '</div>' +
       '<div class="grid grid-2 v2-row">' + blogCard(d) + adsCard(d) + '</div>' +
-      '<div class="grid grid-2 v2-row">' + revenueCard(d) + productsCard(d) + '</div>' +
-      '<div class="grid grid-2 v2-row">' + alertsCard(d) + updatesCard(d) + '</div>' +
-      channelsCard(d) +
+      alertsCard(d) +
+      updatesCard(d) +
       '<div class="grid grid-2 v2-row v2-last">' + radarSection(d, { compact: true }) + seasonSection(d, { compact: true }) + '</div>' +
       foot();
     bindLinks();
