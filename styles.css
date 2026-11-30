@@ -1342,6 +1342,9 @@ a.ta-row:hover { background: #f8fafc; }
 .mg-val { font-size: 12px; font-weight: 720; text-align: right; }
 .mg-val small { display: block; font-size: 10.5px; color: var(--muted); font-weight: 600; }
 
+@media (min-width: 1360px) {
+  .prod-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
 @media (max-width: 1180px) {
   .prod-grid { grid-template-columns: repeat(auto-fill, minmax(196px, 1fr)); gap: 12px; }
 }
@@ -1361,3 +1364,5 @@ a.ta-row:hover { background: #f8fafc; }
   .ta-row { grid-template-columns: 38px 6px minmax(0, 1fr) auto; }
   .ta-go { display: none; }
 }
+
+.grid.v2-row { align-items: start; }

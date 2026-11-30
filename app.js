@@ -416,8 +416,7 @@
     var body = statStrip([
       statCell("누계 집행", num(t.spend), "원"),
       statCell("오늘", today ? num(today.spend) : "—", "원"),
-      statCell("클릭", num(t.clicks), "회"),
-      statCell("CTR", t.ctr == null ? "—" : t.ctr, "%")
+      statCell("클릭", num(t.clicks), "회")
     ]) + rows + more(a.note, "집계 기준");
     return openPanel("쿠팡 광고 성과", esc(a.caption || ""),
       '<span class="chip' + (today && today.spend > 0 ? " live-chip" : "") + '">오늘 ' + (today ? won(today.spend) : "—") + '원</span>', body);
@@ -440,9 +439,15 @@
     var max = 1;
     rows.forEach(function (r) { max = Math.max(max, r.ss || 0, r.cp || 0); });
     var body = '<div class="mg-list">' + top.map(function (r) {
-      var label = shortFruit(String(r.name).replace(/\s+(\d+(\.\d+)?\s*(kg|g)).*$/i, "")) || r.name;
+      var unitParts = String(r.unit || "").split("/").map(function (s) { return s.trim(); }).filter(Boolean);
+      var nm = String(r.name || "");
+      unitParts.forEach(function (p) {
+        nm = nm.split(p).join(" ");
+      });
+      nm = nm.replace(/\s+/g, " ").trim();
+      var label = shortFruit(nm) || r.name;
       return '<div class="mg-row">' +
-        '<span class="mg-name">' + esc(label) + (r.unit ? '<small>' + esc(r.unit.split("/").pop().trim()) + '</small>' : '') + '</span>' +
+        '<span class="mg-name">' + esc(label) + (unitParts.length ? '<small>' + esc(unitParts.join(" · ")) + '</small>' : '') + '</span>' +
         '<span class="mg-bars">' +
         '<i class="mg-bar ss" style="width:' + ((r.ss || 0) / max * 100).toFixed(1) + '%" title="스마트스토어 ' + (r.ss == null ? "—" : r.ss + "%") + '"></i>' +
         '<i class="mg-bar cp" style="width:' + ((r.cp || 0) / max * 100).toFixed(1) + '%" title="쿠팡 ' + (r.cp == null ? "—" : r.cp + "%") + '"></i>' +
