@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="./icon-180.png" />
 <link rel="icon" href="./icon-192.png" />
 <link rel="stylesheet" href="./styles.css?v=17" />
-</head>
+<link rel="stylesheet" href="sourcing-candidates.css?v=1"></head>
 <body>
   <div class="app">
     <header class="topbar">
@@ -51,8 +51,8 @@
         <div class="sidebar-foot">
           <span class="dot-live"></span>
           <div>
-            <strong>데이터 자동 반영</strong>
-            <p><code>data.json</code>만 갱신하면 웹과 앱에 같은 내용이 표시됩니다.</p>
+            <strong>자료 기준일 확인</strong>
+            <p>저장 실적 · 공개 RSS · 주간 보고서의 기준일을 각 화면에서 확인하세요.</p>
           </div>
         </div>
       </aside>
@@ -71,6 +71,16 @@
       window.__err.push("promise: " + String((e && e.reason && e.reason.message) || (e && e.reason)));
     });
   </script>
-  <script src="./app.js?v=18"></script>
+  <link rel="stylesheet" href="./control-room.css?v=1">
+  <script src="./control-room.js?v=1"></script>
+  <script src="./commerce-room.js?v=1"></script>
+  <script src="./shorts-room.js?v=2"></script>
+  <link rel="stylesheet" href="./strategy-room.css?v=2">
+  <script src="./strategy-room.js?v=2"></script>
+  <link rel="stylesheet" href="./margin-room.css?v=1">
+  <script src="./margin-core.js?v=1"></script>
+  <script src="./sourcing-candidates.js?v=1"></script>
+  <script src="./margin-room.js?v=1"></script>
+  <script src="./app.js?v=21"></script>
 </body>
 </html>

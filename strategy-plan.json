@@ -1,0 +1,264 @@
+{
+  "company": "디어러스 · DearUs",
+  "asOf": "2026-12-01",
+  "basis": "11/30 저장 실적·12/1 보고서·현재 작업 기록 / 실시간 판매 조회 아님",
+  "current": 57120,
+  "target": 10000000,
+  "deadline": "2026-12-21",
+  "goals": [
+    {
+      "label": "12월 21일까지",
+      "value": "매출 1,000만원",
+      "note": "누적 판매 목표 · 기존 11월 주문 포함"
+    },
+    {
+      "label": "3개월 안에",
+      "value": "월매출 1억원",
+      "note": "성장 목표 · 현재 달성 예측 아님"
+    },
+    {
+      "label": "2027년",
+      "value": "연매출 10억원 이상",
+      "note": "순이익률 목표 20~30% 이상"
+    }
+  ],
+  "products": [
+    {
+      "id": "tree",
+      "name": "크리스마스 트리",
+      "price": 54900,
+      "quantity": 60
+    },
+    {
+      "id": "trunk",
+      "name": "트렁크 정리함",
+      "price": 29700,
+      "quantity": 60
+    },
+    {
+      "id": "cover",
+      "name": "하프 커버",
+      "price": 18900,
+      "quantity": 100
+    },
+    {
+      "id": "fruit",
+      "name": "과일 · 평균가 가정",
+      "price": 14900,
+      "quantity": 200
+    }
+  ],
+  "businesses": [
+    {
+      "name": "모두의 숲 · 상품 판매",
+      "role": "단기 매출 주력",
+      "status": "판매 실적 있음",
+      "action": "타이벡 원가·납기 확인 → 단체 견적 → 검증 상품 2개 집중",
+      "proof": "57,120원은 배송중 주문 기준. 딸기 역마진 기록과 상품 URL 불일치 해결 필요.",
+      "route": "forest"
+    },
+    {
+      "name": "남는가게 · 사업 진단",
+      "role": "유료 서비스 검증",
+      "status": "유료 매출 미확인",
+      "action": "무료 진단 → 숫자 해석 상담 → 2주 실행 → 월별 관리",
+      "proof": "제안가 99,000원 상담은 미출시 가설. 유료 3명 검증 전 목표 매출에 합산하지 않음.",
+      "route": "namneun"
+    },
+    {
+      "name": "쇼핑커넥트 · 제휴",
+      "role": "콘텐츠 부수 수익",
+      "status": "주문 실적 미확인",
+      "action": "사용 목적에 맞는 3개 상품에 유입 집중 → 승인 수수료 확인",
+      "proof": "제휴 상품 거래액은 자사 매출이 아님. 실제 발생 수수료 별도 관리.",
+      "route": "shopping"
+    },
+    {
+      "name": "브랜드커넥트 · 협찬",
+      "role": "현금 회수·시간당 수익",
+      "status": "33,780원 지급 대기",
+      "action": "뉴브 입금 확인 → 제작 시간 대비 수익 기준으로 캠페인 선정",
+      "proof": "12/21 지급 예정은 과거 활동 정산. 신규 상품 매출에 더하지 않음.",
+      "route": "brandconnect"
+    },
+    {
+      "name": "캐릭터·반전 쇼츠",
+      "role": "장기 콘텐츠 자산",
+      "status": "수익 검증 전",
+      "action": "시청 유지와 반복 제작비를 검증하고 제휴 가능성 확인",
+      "proof": "누몽과 콩실 등은 단기 목표 기여액 0원 가정. 조회수를 매출로 환산하지 않음.",
+      "route": "shorts"
+    }
+  ],
+  "channels": [
+    {
+      "id": "smartstore",
+      "name": "스마트스토어 · forest4us",
+      "action": "중량·등급·배송비 정리, 20/50박스 단체 견적",
+      "destination": "상품 결제·단체 문의",
+      "metric": "구매전환·박스당 공헌이익·취소"
+    },
+    {
+      "id": "coupang",
+      "name": "쿠팡 · 디어러스",
+      "action": "판매자·옵션·URL 확인 후 트리/커버별 광고 분리",
+      "destination": "확인한 판매자 상품",
+      "metric": "CPA·귀속 구매·반품 차감 이익"
+    },
+    {
+      "id": "blog",
+      "name": "블로그 · take1112",
+      "action": "구매 판단 2편 + 손익 해석 2편, 글마다 CTA 하나",
+      "destination": "상품 또는 무료 진단",
+      "metric": "목적지 클릭·진단 완료·상담"
+    },
+    {
+      "id": "youtube",
+      "name": "유튜브 · storenote_kr",
+      "action": "검증된 2편 우선, 3상품×2훅 순차 시험",
+      "destination": "실제 눌리는 프로필 링크",
+      "metric": "프로필 방문·상품 방문·구매"
+    },
+    {
+      "id": "clip",
+      "name": "클립 · storenote",
+      "action": "정보/상품 태그와 도착점 확인 후 게시",
+      "destination": "상품·관련 진단 글",
+      "metric": "태그 클릭·구매·상담"
+    },
+    {
+      "id": "tiktok",
+      "name": "틱톡 · moduforest_kr",
+      "action": "첫 2초 문제 제시, 프로필 웹링크 자격 확인",
+      "destination": "사용 가능한 프로필 경로",
+      "metric": "시청 유지·프로필·목적지 방문"
+    },
+    {
+      "id": "instagram",
+      "name": "인스타 · 2개 계정",
+      "action": "과일 계정은 포장·배송, 매장 계정은 비용 착각 카드",
+      "destination": "상품/견적 또는 남는가게",
+      "metric": "문의→견적→결제 / 진단 완료"
+    },
+    {
+      "id": "threads",
+      "name": "스레드 · 2개 계정",
+      "action": "방문 목적별 질문 답변, 매장 숫자 해석 하루 1개",
+      "destination": "관련 상품·블로그·진단",
+      "metric": "유효 문의·진단·결제"
+    },
+    {
+      "id": "shopping",
+      "name": "쇼핑커넥트",
+      "action": "상품 3개 우선, 제휴 링크와 고지 확인",
+      "destination": "실제 제휴 상품",
+      "metric": "주문·승인 수수료"
+    },
+    {
+      "id": "brandconnect",
+      "name": "브랜드커넥트",
+      "action": "정산 확인, 제작 시간 대비 캠페인 선별",
+      "destination": "제출·승인·정산",
+      "metric": "시간당 수익·은행 입금"
+    }
+  ],
+  "milestones": [
+    {
+      "date": "12/1–2",
+      "title": "판매 기반 확인",
+      "action": "주력 2개 원가·공헌이익표, 공급·납기, 구매 링크 확인",
+      "target": "실적 재조회 필요"
+    },
+    {
+      "date": "12/3–5",
+      "title": "단체 제안·첫 시험",
+      "action": "제안서·주문 안내 준비, 유효 견적 5건 도전",
+      "target": "신규 누적 100만원"
+    },
+    {
+      "date": "12/6–10",
+      "title": "검증 상품 집중",
+      "action": "트리 납기·12/8 가격·광고 예약 실제 상태 점검",
+      "target": "신규 누적 350만원"
+    },
+    {
+      "date": "12/11–15",
+      "title": "단체 계약·배송",
+      "action": "계약 가능한 견적 마감, 배송 가능 수량만 판매",
+      "target": "신규 누적 650만원"
+    },
+    {
+      "date": "12/16–21",
+      "title": "배송·환불·실적 대조",
+      "action": "재구매·소개, 주문·출고·정산을 각각 집계",
+      "target": "신규 누적 994.3만원"
+    }
+  ],
+  "videos": [
+    {
+      "name": "하프 커버",
+      "status": "수정 파일 준비",
+      "detail": "계정·상품 링크 확인 후 교체",
+      "tone": "ready"
+    },
+    {
+      "name": "트리",
+      "status": "수정 파일 준비",
+      "detail": "계정·상품 링크 확인 후 교체",
+      "tone": "ready"
+    },
+    {
+      "name": "정리함",
+      "status": "v3 반려 · v4 새 제작 중",
+      "detail": "자켓 자동 들림·장보기 상황 부적합으로 v3 사용자 반려. 남자 반전 코미디·차량 상시용품 상황으로 v4 제작 중. 승인·게시 0건",
+      "tone": "review",
+      "state": "story_v4_production",
+      "publishAllowed": false,
+      "previousState": "story_v3_rejected",
+      "finalApproved": false
+    },
+    {
+      "name": "스쿱",
+      "status": "9.9초 제품 사진 포함 편집본 · 승인 대기",
+      "detail": "실제 옵션 사진 추가. 생성 장면 각인 미세 변형·실제 치수 미확인 · 사용자 승인 전 업로드 0건",
+      "tone": "blocked",
+      "state": "edited_9_9s_pending_user_approval",
+      "publishAllowed": false,
+      "finalApproved": false
+    }
+  ],
+  "replacements": {
+    "done": 0,
+    "total": 9,
+    "note": "3상품 × 유튜브·클립·틱톡 / 새 게시 URL 확인 전 미완료"
+  },
+  "sources": [
+    {
+      "title": "YouTube 링크 안내",
+      "url": "https://support.google.com/youtube/answer/13748639"
+    },
+    {
+      "title": "네이버 구매전환 안내",
+      "url": "https://ads.naver.com/help/faq/966"
+    },
+    {
+      "title": "쿠팡 광고 가이드",
+      "url": "https://ads.coupang.com/wp-content/ads-coupang/pdf/Coupang%20Ads%20Guide%20Book.pdf"
+    }
+  ],
+  "productionUpdate": "2026-12-02 · 곰 티스푼 9.9초 제품사진 포함 편집본 승인 대기 · 전체 업로드 0건",
+  "generation": {
+    "status": "새 원본 생성·다운로드 완료",
+    "account": "Flow Pro",
+    "creditsObservation": "생성 전 1,000크레딧 확인 · 생성 후 잔액 재조회 아님",
+    "quality": "곰 티스푼 9.9초 실제 옵션 사진 포함 편집본이 준비됐으나 생성 각인 미세 변형·실제 치수 미확인이 남아 최종 승인 전입니다. 채널 업로드 0건입니다."
+  },
+  "namneunStatus": "12/2 v14 운영 반영 · 12업종 · 9영역 · 27문항 자가점검. 사이트·상권 자동 조회는 미연결이며 외부 근거 직접 확인이 필요합니다.",
+  "namneunRelease": {
+    "version": 14,
+    "date": "2026-12-02",
+    "url": "https://namneun-store-lab-20261027.take1112.chatgpt.site/",
+    "status": "operating",
+    "limits": "자동 사이트·상권 분석 미연결 / 자가점검·근거 기록 기반"
+  }
+}

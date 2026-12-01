@@ -1,12 +1,28 @@
 /* 매장경영노트 수익화 대시보드 — 서비스 워커
    앱 파일은 네트워크를 먼저 확인해 새 배포를 바로 받고, 오프라인일 때만 캐시를 씁니다.
    데이터(data.json)도 항상 네트워크 우선이라 갱신 내용이 즉시 반영됩니다. */
-const CACHE = "storenote-dash-v14";
+const CACHE = "storenote-dash-v20";
 const ASSETS = [
+  "./sourcing-candidates.js",
+  "./sourcing-candidates.css",
+  "./sourcing-candidates.json",
   "./",
   "./index.html",
   "./styles.css",
   "./app.js",
+  "./control-room.js",
+  "./control-room.css",
+  "./commerce-room.js",
+  "./shorts-room.js",
+  "./strategy-room.js",
+  "./margin-core.js",
+  "./margin-room.js",
+  "./margin-room.css",
+  "./strategy-room.css",
+  "./strategy-plan.json",
+  "./shorts-workflow.json",
+  "./blog-feed.json",
+  "./weekly-update.json",
   "./generator.html",
   "./data.json",
   "./manifest.webmanifest",

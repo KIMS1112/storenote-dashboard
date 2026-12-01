@@ -1,0 +1,41 @@
+{
+  "asOf":"2026-12-01T10:00:00+09:00",
+  "source":"사용자 제공 주간 종합보고서 · 2026-11-24~12-01",
+  "verification":"보고서 기반 · 플랫폼 실시간 재조회 아님",
+  "metrics":{"sales":57120,"adSpend":3196,"brandPending":33780,"youtubeVideos":5,"youtubeViews":1267,"youtubeSubscribers":1,"threadsViews":3485,"threadsFollowers":6,"threadsAsOf":"2026-11-29 19:12","shopProducts":51,"shopCollections":8},
+  "events":[
+    {"date":"2026-11-27","channel":"blog","title":"뉴브 리뷰 발행·브랜드커넥트 2/2 제출","state":"보고서상 완료","page":8},
+    {"date":"2026-11-29","channel":"tiktok","title":"틱톡 @moduforest_kr 개설","state":"보고서상 완료","page":2},
+    {"date":"2026-11-30","channel":"smartstore","title":"타이벡 첫 주문 4건·5박스 발송 처리","state":"집하 확인 필요","page":3},
+    {"date":"2026-11-30","channel":"coupang","title":"비식품 3종 등록·판매 시작","state":"보고서상 완료","page":1},
+    {"date":"2026-11-30","channel":"brandconnect","title":"뉴브 33,780원 정산 확정","state":"12/21 지급 대기","page":8},
+    {"date":"2026-12-01","channel":"youtube","title":"쇼츠 4편 공개 전환","state":"보고서상 공개","page":8}
+  ],
+  "priorities":[
+    {"channel":"forest","title":"딸기 800g 원가·판매가 재확인","detail":"보고서상 역마진 발견. 동일 등급·실중량·배송비로 재계산 후 가격 또는 공급처 결정.","status":"검토 필요"},
+    {"channel":"clip","title":"정보태그·게시 완료 확인","detail":"보고서상 4주차 정보태그 누락. 새 콘텐츠는 게시 전 정보태그와 마감 확인.","status":"게시 전 점검"},
+    {"channel":"coupang","title":"12/8 가격·광고 종료점검","detail":"보고서에 예약 기록 존재. 이 환경에서 예약 실행은 확인되지 않음. 가격·광고비 변경은 별도 실행.","status":"예약 이관 확인"}
+  ],
+  "schedules":[
+    {"name":"매장경영노트 스레드","time":"10:00 · 19:00","reported":"가동","actual":"이 환경 연결 미확인"},
+    {"name":"모두의 숲 스레드·인스타","time":"11:00 · 16:00","reported":"가동","actual":"이 환경 연결 미확인"},
+    {"name":"대시보드 동기화","time":"10:45 · 14:45 · 18:45 · 22:45","reported":"가동","actual":"기존 수집기 연결 필요"},
+    {"name":"브랜드커넥트 주간점검","time":"월요일 09:10","reported":"가동","actual":"이 환경 연결 미확인"},
+    {"name":"클립 대본 / 매장 인스타","time":"중단 유지","reported":"중단","actual":"자동 재개하지 않음"}
+  ],
+  "posts":[
+    {"channel":"youtube","account":"storenote_kr","title":"차량 하프 커버","url":"https://www.youtube.com/shorts/HoBWusAGdyc","publishedAt":"2026-12-01","type":"영상"},
+    {"channel":"youtube","account":"storenote_kr","title":"크리스마스 트리","url":"https://www.youtube.com/shorts/umaWrcwnIdQ","publishedAt":"2026-12-01","type":"영상"},
+    {"channel":"youtube","account":"storenote_kr","title":"트렁크 정리함","url":"https://www.youtube.com/shorts/5mZYXxg9lqw","publishedAt":"2026-12-01","type":"영상"},
+    {"channel":"youtube","account":"storenote_kr","title":"아이스크림 스푼 · 제휴","url":"https://www.youtube.com/shorts/PKqZs1LMTYw","publishedAt":"2026-12-01","type":"영상"},
+    {"channel":"youtube","account":"storenote_kr","title":"오라덴스 실사 영상","url":"https://www.youtube.com/shorts/HPxJklfEVK4","publishedAt":null,"type":"영상"},
+    {"channel":"clip","account":"storenote","title":"차량 하프 커버","url":"https://naver.me/I5wzyAjR","publishedAt":"2026-11-30","type":"영상"},
+    {"channel":"clip","account":"storenote","title":"크리스마스 트리","url":"https://naver.me/5JqWGz71","publishedAt":"2026-11-30","type":"영상"},
+    {"channel":"clip","account":"storenote","title":"트렁크 정리함","url":"https://naver.me/FiP5v9dT","publishedAt":"2026-11-30","type":"영상"},
+    {"channel":"clip","account":"storenote","title":"아이스크림 스푼 · 제휴","url":"https://naver.me/xONcdOlC","publishedAt":"2026-11-30","type":"영상"},
+    {"channel":"tiktok","account":"moduforest_kr","title":"차량 하프 커버","url":"https://www.tiktok.com/@moduforest_kr/video/7713972516817079574","publishedAt":"2026-11-30","type":"영상"},
+    {"channel":"tiktok","account":"moduforest_kr","title":"크리스마스 트리","url":"https://www.tiktok.com/@moduforest_kr/video/7713972942572490007","publishedAt":"2026-11-30","type":"영상"},
+    {"channel":"tiktok","account":"moduforest_kr","title":"트렁크 정리함","url":"https://www.tiktok.com/@moduforest_kr/video/7713973282147536150","publishedAt":"2026-11-30","type":"영상"},
+    {"channel":"tiktok","account":"moduforest_kr","title":"아이스크림 스푼 · 제휴","url":"https://www.tiktok.com/@moduforest_kr/video/7713974030755286294","publishedAt":"2026-11-30","type":"영상"}
+  ]
+}

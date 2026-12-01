@@ -108,16 +108,17 @@
     var overview = '<a class="nav-item' + (state.view === "overview" ? " is-active" : "") +
       '" href="#/overview" data-nav="overview"><span class="nav-dot" style="background:#0b1220"></span>' +
       '<span class="nav-name">통합 대시보드</span></a>';
-    var items = d.channels.map(function (ch) {
+    var navChannels = window.StoreRoom ? StoreRoom.ids.map(function(id){return d.channels.find(function(c){return c.id===id;}) || {id:id,name:StoreRoom.names[id],accent:'#526783',status:'waiting'};}) : d.channels;
+    var items = navChannels.map(function (ch) {
       var st = statusOf(ch.status);
-      return '<a class="nav-item' + (state.view === "channel" && state.channel === ch.id ? " is-active" : "") +
+      return '<a class="nav-item' + (["channel","room","legacy"].includes(state.view) && state.channel === ch.id ? " is-active" : "") +
         '" href="#/' + esc(ch.id) + '">' +
         '<span class="nav-dot" style="background:' + esc(ch.accent) + '"></span>' +
         '<span class="nav-name">' + esc(ch.name) + '</span>' +
         '<span class="nav-state" style="background:' + st.color + '"></span></a>';
     }).join("");
     var radarN = radarOpenCount(d);
-    var tools = '<div class="nav-label">도구</div>' +
+    var tools = '<a class="nav-item" href="#/strategy">디어러스 성장전략</a><a class="nav-item" href="#/sourcing">소싱·원가 한도</a><div class="nav-label">도구</div><a class="nav-item" href="#/shorts">쇼츠 제작 작업실</a><a class="nav-item" href="#/automation">자동화 연결 현황</a>' +
       '<a class="nav-item' + (state.view === "radar" ? " is-active" : "") + '" href="#/radar">' +
       '<span class="nav-dot" style="background:#e11d48"></span><span class="nav-name">수익화 레이더</span>' +
       (radarN ? '<span class="nav-count">' + radarN + '</span>' : '') + '</a>' +
@@ -134,9 +135,9 @@
       '<a class="m-pill' + (state.view === "overview" ? " is-active" : "") + '" href="#/overview">통합</a>' +
       '<a class="m-pill' + (state.view === "radar" ? " is-active" : "") + '" href="#/radar">레이더</a>' +
       '<a class="m-pill' + (state.view === "board" ? " is-active" : "") + '" href="#/board">작업 보드</a>' +
-      '<a class="m-pill" href="./generator.html">마진 생성기</a>' +
-      d.channels.map(function (ch) {
-        return '<a class="m-pill' + (state.view === "channel" && state.channel === ch.id ? " is-active" : "") +
+      '<a class="m-pill" href="#/strategy">성장전략</a><a class="m-pill" href="#/sourcing">소싱·원가</a><a class="m-pill" href="#/shorts">쇼츠 제작</a><a class="m-pill" href="./generator.html">마진 생성기</a>' +
+      navChannels.map(function (ch) {
+        return '<a class="m-pill' + (["channel","room","legacy"].includes(state.view) && state.channel === ch.id ? " is-active" : "") +
           '" href="#/' + esc(ch.id) + '"><span class="nav-dot" style="background:' + esc(ch.accent) + '"></span>' +
           esc(ch.name) + '</a>';
       }).join("");
@@ -144,6 +145,13 @@
 
   function parseHash() {
     var h = (location.hash || "#/overview").replace(/^#\/?/, "");
+    if (h === 'reports') return {view:'reports'};
+    if (h === 'sourcing') return {view:'sourcing'};
+    if (h === 'strategy') return {view:'strategy'};
+    if (h === 'shorts') return {view:'shorts'};
+    if (h === 'automation') return {view:'automation'};
+    if (h.indexOf('legacy/') === 0) return {view:'legacy',id:h.split('/')[1]};
+    if (window.StoreRoom && window.StoreRoom.ids.indexOf(h)>=0) return {view:'room',id:h};
     if (!h || h === "overview") return { view: "overview", id: null };
     if (h === "radar") return { view: "radar", id: null };
     if (h === "board") return { view: "board", id: null };
@@ -156,7 +164,16 @@
     state.view = r.view;
     state.channel = r.id;
     renderNav();
-    if (r.view === "overview") renderOverview();
+    document.querySelectorAll('canvas').forEach(function(c){if(c._observer)c._observer.disconnect();});
+    if (r.view === "overview" && window.StoreRoom) {main.innerHTML=StoreRoom.overview(state.data);StoreRoom.bind(state.data);main.insertAdjacentHTML('afterbegin','<p><a class="cr-primary-btn" href="#/strategy">DearUs · 매출 목표와 사업 실행안 보기 →</a></p>');}
+    else if (r.view === 'room') {main.innerHTML=StoreRoom.channel(state.data,r.id);StoreRoom.bind(state.data,r.id);if(window.CommerceRoom&&['smartstore','coupang','forest'].indexOf(r.id)>=0)CommerceRoom.mount(main,r.id,state.data);}
+    else if (r.view === 'automation') main.innerHTML='<p><a class="cr-primary-btn" href="#/shorts">쇼츠 제작·자동화 작업실 열기</a></p>'+StoreRoom.automation();
+    else if (r.view === 'sourcing') MarginRoom.mount(main);
+    else if (r.view === 'strategy') StrategyRoom.mount(main);
+    else if (r.view === 'shorts') ShortsRoom.mount(main);
+    else if (r.view === 'reports') renderOverview();
+    else if (r.view === 'legacy') renderChannel(state.data.channels.filter(function(c){return c.id===r.id;})[0]);
+    else if (r.view === "overview") renderOverview();
     else if (r.view === "radar") renderRadar();
     else if (r.view === "board") renderBoard();
     else renderChannel(state.data.channels.filter(function (c) { return c.id === r.id; })[0]);
@@ -1193,7 +1210,8 @@
 
   /* ---------------- 시작 ---------------- */
   function boot() {
-    loadData(false).then(function (data) {
+    loadData(false).then(async function (data) {
+      if(window.StoreRoom)await StoreRoom.load();
       state.data = data;
       $("#updatedAt").textContent = "업데이트 " + data.meta.updated_label;
       $("#brandTitle").textContent = "매장경영노트";
@@ -1208,11 +1226,12 @@
   $("#refreshBtn").addEventListener("click", function () {
     var btn = this;
     btn.classList.add("spinning");
-    loadData(true).then(function (data) {
+    loadData(true).then(async function (data) {
+      if(window.StoreRoom)await StoreRoom.load();
       state.data = data;
       $("#updatedAt").textContent = "업데이트 " + data.meta.updated_label;
       route();
-      toast("최신 데이터로 새로고침했습니다");
+      toast("저장된 최신 자료를 다시 불러왔습니다. 기준일을 확인하세요.");
     }).catch(function () { toast("데이터를 새로고침하지 못했습니다"); })
       .then(function () { setTimeout(function () { btn.classList.remove("spinning"); }, 400); });
   });
