@@ -30,7 +30,7 @@
       if(c.id==='threads'&&l.url.includes('/post/'))all.push({channel:'threads',account:l.url.match(/@([^/]+)/)?.[1],title:l.label==='10시 글'?'핸드워시 운영 이야기':l.label==='11시 글'?'사과 이야기':l.label,url:l.url,type:'글',publishedAt:'2026-11-30',source:'기존 운영 기록'});
       if(c.id==='instagram'&&/\/(p|reel)\//.test(l.url))all.push({channel:c.id,account:'secondarylife2026',title:'꿀고구마 릴스',url:l.url,type:'영상',publishedAt:'2026-11-30',source:'기존 운영 기록'});
     }
-    for(const p of d.shop_products?.items||[])for(const c of p.channels||[]){const channel=c.label==='쿠팡'?'coupang':'smartstore';all.push({channel,account:profiles[channel][0][0],title:p.name+' · '+p.spec,url:c.url,type:'상품',source:'저장된 상품 · '+d.shop_products.updated_label+' · 당시 가격 '+c.price,publishedAt:null});if(channel==='smartstore')all.push({...all[all.length-1],channel:'forest',account:'모두의 숲'});}
+    for(const p of d.shop_products?.items||[])for(const c of p.channels||[]){if(!c.url)continue;const channel=c.label==='쿠팡'?'coupang':'smartstore';all.push({channel,account:profiles[channel][0][0],title:p.name+' · '+p.spec,url:c.url,type:'상품',source:'저장된 상품 · '+d.shop_products.updated_label+' · 당시 가격 '+c.price,publishedAt:null});if(channel==='smartstore')all.push({...all[all.length-1],channel:'forest',account:'모두의 숲'});}
     const seen=new Set();return all.filter(p=>{let key=p.channel+':'+p.url.replace(/\?.*$/,'').replace('www.','').replace(/\/$/,'');if(seen.has(key))return false;seen.add(key);return true;}).sort((a,b)=>(Date.parse(b.publishedAt)||0)-(Date.parse(a.publishedAt)||0));
   };
   const panel=(title,body,sub='')=>`<section class="cr-panel"><div class="cr-section-head"><div><h2>${title}</h2>${sub?`<p>${sub}</p>`:''}</div></div>${body}</section>`;

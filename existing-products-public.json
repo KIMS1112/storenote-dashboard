@@ -1,0 +1,1497 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-02",
+  "sourceVersion": 71,
+  "remoteProductEdits": 0,
+  "note": "현재 조회와 기존 스냅샷을 구분합니다. 판매자센터 로그인 전이라 상품 원격 수정은 0건입니다.",
+  "items": [
+    {
+      "id": "smartstore-13890314825",
+      "platform": "smartstore",
+      "sellerProductId": "13890314825",
+      "consumerProductId": "13890314825",
+      "url": "https://smartstore.naver.com/forest4us/products/13890314825",
+      "linkStatus": "current",
+      "name": "논산 설향딸기",
+      "snapshotPrice": 22900,
+      "snapshotAt": "2026-12-01T18:49:00+09:00",
+      "current": {
+        "title": {
+          "status": "current",
+          "value": "논산 설향딸기 500g 1kg 산지직송 제철 생딸기",
+          "evidenceIds": [
+            "live-20261202-smartstore-13890314825"
+          ],
+          "checkedAt": "2026-12-02"
+        },
+        "selectedOption": {
+          "status": "current",
+          "value": "500g 상 20구",
+          "evidenceIds": [
+            "live-20261202-smartstore-13890314825"
+          ],
+          "checkedAt": "2026-12-02"
+        },
+        "salePrice": {
+          "status": "current",
+          "value": 22900,
+          "evidenceIds": [
+            "live-20261202-smartstore-13890314825"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "shipping": {
+          "status": "current",
+          "value": 0,
+          "evidenceIds": [
+            "live-20261202-smartstore-13890314825"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "deliveredTotal": {
+          "status": "current",
+          "value": 22900,
+          "evidenceIds": [
+            "live-20261202-smartstore-13890314825"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "stock": {
+          "status": "unknown",
+          "value": null,
+          "unit": "units",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "promotionConditions": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "optionRows": [
+          {
+            "option": "500g 상 20구",
+            "price": 22900,
+            "declaredActualWeight": null,
+            "status": "current",
+            "observedAt": "2026-12-02"
+          },
+          {
+            "option": "500g 특 15구",
+            "price": 26900,
+            "declaredActualWeight": null,
+            "status": "current",
+            "observedAt": "2026-12-02"
+          },
+          {
+            "option": "1kg 상",
+            "price": 26900,
+            "declaredActualWeight": null,
+            "status": "current",
+            "observedAt": "2026-12-02"
+          }
+        ],
+        "islandShipping": {
+          "status": "current",
+          "value": 4000,
+          "unit": "KRW",
+          "evidenceIds": [
+            "live-20261202-smartstore-13890314825"
+          ]
+        }
+      },
+      "issues": [
+        "중량 표기와 실제 순중량은 공급 근거 대조 필요"
+      ],
+      "priority": "P0",
+      "conflicts": [
+        {
+          "status": "needs_reconciliation",
+          "source": "shop_products updated 2026-11-30 22:47",
+          "detail": "구 카드500g·800g 표시는 최신sales500g·1kg와 충돌. 800g 정리 기록 존재",
+          "resolution": "최신 판매자 화면과 옵션별 등록번호를 확인하고 별도수정. 원본자동덮어쓰기금지"
+        }
+      ],
+      "specs": [],
+      "reviewStatus": "live_price_and_link_verified_content_review_pending",
+      "improvement": {
+        "status": "수정안 준비 완료 · 원격 반영 대기",
+        "proposedTitle": "논산 설향딸기 500g 1kg 상 특 옵션 선택",
+        "keywords": [
+          "생딸기",
+          "디저트 과일",
+          "과일 간식"
+        ],
+        "customerHtml": "<div lang=\"ko\" style=\"max-width:860px;margin:auto;color:#432b30;background:#fffaf7;font-family:Arial,'Malgun Gothic',sans-serif;word-break:keep-all;line-height:1.7\"><div style=\"padding:34px 24px 28px;border-bottom:1px solid #e5d9d2\"><p style=\"font-size:14px;letter-spacing:2px;margin:0;color:#9c304c\">충남 논산 · 설향</p><h2 style=\"font-size:34px;line-height:1.3;margin:15px 0\">논산 설향딸기</h2><p style=\"font-size:20px;margin:0\">500g은 알 수까지,<br>1kg은 옵션부터 확인하세요.</p></div><div style=\"padding:26px 24px;background:white\"><h3 style=\"font-size:24px;margin:0 0 14px\">세 가지 옵션, 한눈에 비교</h3><table style=\"width:100%;border-collapse:collapse;font-size:18px\"><thead><tr style=\"background:#f9edef\"><th style=\"padding:12px;text-align:left\">등록 옵션명</th><th style=\"padding:12px;text-align:left\">구성 확인</th></tr></thead><tbody><tr><th style=\"padding:17px 10px;text-align:left;border-bottom:1px solid #e5d9d2\">500g 상 20구</th><td style=\"padding:17px 10px;border-bottom:1px solid #e5d9d2\">20구 구성</td></tr><tr><th style=\"padding:17px 10px;text-align:left;border-bottom:1px solid #e5d9d2\">500g 특 15구</th><td style=\"padding:17px 10px;border-bottom:1px solid #e5d9d2\">15구 구성</td></tr><tr><th style=\"padding:17px 10px;text-align:left;border-bottom:1px solid #e5d9d2\">1kg 상</th><td style=\"padding:17px 10px;border-bottom:1px solid #e5d9d2\">1kg 표기 옵션</td></tr></tbody></table><p style=\"font-size:14px;color:#70575d;margin-top:18px\">옵션명 기준 안내입니다. 현재 옵션별 판매가는 구매 선택창을 확인해 주세요.</p></div><div style=\"padding:26px 24px\"><h3 style=\"font-size:24px;margin:0 0 14px\">주문 전에 확인해 주세요</h3><p style=\"font-size:17px\"><b>중량 기준</b><br>포장 포함 여부 등 상세 중량 안내를 확인한 후 주문해 주세요.</p><p style=\"font-size:17px\"><b>배송 안내</b><br>기본 배송비는 무료이며, 도서지역은 추가 배송비 4,000원이 표시되어 있습니다. 최종 배송비는 주소 입력 후 확인해 주세요.</p><p style=\"font-size:17px\"><b>수령 후 문의</b><br>상품 상태에 이상이 있다면 상품과 포장 상태 사진을 남기고 판매자 문의로 연락해 주세요. 접수·처리 기준은 기존 판매자 안내를 확인해 주세요.</p></div></div>",
+        "publishAllowed": false
+      }
+    },
+    {
+      "id": "smartstore-13881502490",
+      "platform": "smartstore",
+      "sellerProductId": "13881502490",
+      "consumerProductId": "13881502490",
+      "url": "https://smartstore.naver.com/forest4us/products/13881502490",
+      "linkStatus": "current",
+      "name": "경북 부사사과",
+      "snapshotPrice": 13900,
+      "snapshotAt": "2026-12-01T18:49:00+09:00",
+      "current": {
+        "title": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "selectedOption": {
+          "status": "current",
+          "value": "대표 표시가 / 옵션별 가격 상이",
+          "evidenceIds": [
+            "live-20261202-smartstore-13881502490"
+          ],
+          "checkedAt": "2026-12-02"
+        },
+        "salePrice": {
+          "status": "current",
+          "value": 13900,
+          "evidenceIds": [
+            "live-20261202-smartstore-13881502490"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "shipping": {
+          "status": "current",
+          "value": 0,
+          "evidenceIds": [
+            "live-20261202-smartstore-13881502490"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "deliveredTotal": {
+          "status": "current",
+          "value": 13900,
+          "evidenceIds": [
+            "live-20261202-smartstore-13881502490"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "stock": {
+          "status": "unknown",
+          "value": null,
+          "unit": "units",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "promotionConditions": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "optionRows": [
+          {
+            "option": "3kg 소과18~22",
+            "price": 9900,
+            "declaredActualWeight": "2.7kg",
+            "status": "current",
+            "observedAt": "2026-12-02"
+          },
+          {
+            "option": "5kg 소과28~35",
+            "price": 13900,
+            "declaredActualWeight": "4.5kg",
+            "status": "current",
+            "observedAt": "2026-12-02"
+          },
+          {
+            "option": "5kg 중과18~21",
+            "price": 19900,
+            "declaredActualWeight": "4.5kg",
+            "status": "current",
+            "observedAt": "2026-12-02"
+          },
+          {
+            "option": "5kg 중대16~18",
+            "price": 21900,
+            "declaredActualWeight": "4.5kg",
+            "status": "current",
+            "observedAt": "2026-12-02"
+          }
+        ],
+        "islandShipping": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [
+            "live-20261202-smartstore-13881502490"
+          ]
+        },
+        "shippingRegions": {
+          "jeju": 3000,
+          "otherIslands": 7000,
+          "status": "current",
+          "observedAt": "2026-12-02"
+        }
+      },
+      "issues": [
+        "상품명 중량과 실제 내용량 차이를 옵션 앞에서 명확히 안내",
+        "세척사과 태그는 세척 근거 미확인"
+      ],
+      "priority": "P0",
+      "conflicts": [],
+      "specs": [],
+      "reviewStatus": "live_price_and_link_verified_content_review_pending",
+      "improvement": {
+        "status": "수정안 준비 완료 · 원격 반영 대기",
+        "proposedTitle": "부사 가정용 사과 소과 중과 중대과 옵션 선택",
+        "keywords": [
+          "가정용 사과",
+          "부사 사과",
+          "소과 사과",
+          "중과 사과"
+        ],
+        "customerHtml": "<div lang=\"ko\" style=\"max-width:860px;margin:auto;background:#faf9f3;color:#27372b;font-family:Arial,'Malgun Gothic',sans-serif;word-break:keep-all;line-height:1.7\"><div style=\"padding:36px 24px\"><p style=\"margin:0;font-size:14px;letter-spacing:2px\">모두의숲 · 선택 가이드</p><h2 style=\"font-size:32px;line-height:1.35;margin:18px 0\">부사 가정용 사과 소과 중과 중대과 옵션 선택</h2><p style=\"font-size:21px;margin:0\">박스 표기와 실제 과일 중량을 함께 확인하세요.</p></div><div style=\"padding:28px 24px;background:white\"><h3 style=\"font-size:24px;margin:0 0 16px\">선택 정보를 한눈에</h3><table style=\"width:100%;border-collapse:collapse;font-size:18px\"><tr><th style=\"padding:16px 10px;text-align:left;border-bottom:1px solid #deded4\">3kg 소과</th><td style=\"padding:16px 10px;border-bottom:1px solid #deded4\">실과일 2.7kg</td></tr><tr><th style=\"padding:16px 10px;text-align:left;border-bottom:1px solid #deded4\">5kg 소과</th><td style=\"padding:16px 10px;border-bottom:1px solid #deded4\">실과일 4.5kg</td></tr><tr><th style=\"padding:16px 10px;text-align:left;border-bottom:1px solid #deded4\">5kg 중과</th><td style=\"padding:16px 10px;border-bottom:1px solid #deded4\">실과일 4.5kg</td></tr><tr><th style=\"padding:16px 10px;text-align:left;border-bottom:1px solid #deded4\">5kg 중대과</th><td style=\"padding:16px 10px;border-bottom:1px solid #deded4\">실과일 4.5kg</td></tr></table><p style=\"font-size:14px;color:#5e685f\">현재 등록 옵션 기준 안내입니다. 판매가는 옵션 선택창에서 확인해 주세요.</p></div><div style=\"padding:28px 24px\"><h3 style=\"font-size:23px;margin:0 0 12px\">주문 전에 확인하세요</h3><p style=\"font-size:17px\">기본 무료 · 제주 3,000원 · 그 외 도서 7,000원. 최종 배송비는 주소 입력 후 확인하세요.</p><p style=\"font-size:16px\">선택한 옵션과 상품 고시, 구성 및 배송 안내를 함께 확인해 주세요. 수령한 상품에 문제가 있으면 상품과 포장 상태 사진을 남기고 판매자 문의로 연락해 주세요.</p></div></div>",
+        "publishAllowed": false
+      }
+    },
+    {
+      "id": "smartstore-13881577935",
+      "platform": "smartstore",
+      "sellerProductId": "13881577935",
+      "consumerProductId": "13881577935",
+      "url": "https://smartstore.naver.com/forest4us/products/13881577935",
+      "linkStatus": "current",
+      "name": "제주 조생 노지감귤",
+      "snapshotPrice": 12900,
+      "snapshotAt": "2026-12-01T18:49:00+09:00",
+      "current": {
+        "title": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "selectedOption": {
+          "status": "current",
+          "value": "대표 표시가 / 옵션별 가격 상이",
+          "evidenceIds": [
+            "live-20261202-smartstore-13881577935"
+          ],
+          "checkedAt": "2026-12-02"
+        },
+        "salePrice": {
+          "status": "current",
+          "value": 12900,
+          "evidenceIds": [
+            "live-20261202-smartstore-13881577935"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "shipping": {
+          "status": "current",
+          "value": 0,
+          "evidenceIds": [
+            "live-20261202-smartstore-13881577935"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "deliveredTotal": {
+          "status": "current",
+          "value": 12900,
+          "evidenceIds": [
+            "live-20261202-smartstore-13881577935"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "stock": {
+          "status": "unknown",
+          "value": null,
+          "unit": "units",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "promotionConditions": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "optionRows": [
+          {
+            "option": "3kg 중대",
+            "price": 9900,
+            "declaredActualWeight": "2.5kg",
+            "status": "current",
+            "observedAt": "2026-12-02"
+          },
+          {
+            "option": "5kg 대과2L",
+            "price": 9900,
+            "declaredActualWeight": "4.5kg",
+            "status": "current",
+            "observedAt": "2026-12-02"
+          },
+          {
+            "option": "5kg 중대L~2L",
+            "price": 12900,
+            "declaredActualWeight": "4.5kg",
+            "status": "current",
+            "observedAt": "2026-12-02"
+          },
+          {
+            "option": "5kg 로얄중과",
+            "price": 17900,
+            "declaredActualWeight": "4.5kg",
+            "status": "current",
+            "observedAt": "2026-12-02"
+          }
+        ],
+        "islandShipping": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [
+            "live-20261202-smartstore-13881577935"
+          ]
+        },
+        "shippingRegions": {
+          "jeju": 3000,
+          "otherIslands": 7000,
+          "status": "current",
+          "observedAt": "2026-12-02"
+        }
+      },
+      "issues": [
+        "상품명 중량과 실제 내용량 차이를 옵션 앞에서 명확히 안내"
+      ],
+      "priority": "P0",
+      "conflicts": [],
+      "specs": [],
+      "reviewStatus": "live_price_and_link_verified_content_review_pending",
+      "improvement": {
+        "status": "수정안 준비 완료 · 원격 반영 대기",
+        "proposedTitle": "제주 감귤 중대과 대과 로얄과 옵션 선택",
+        "keywords": [
+          "제주 감귤",
+          "대과 감귤",
+          "중대과 감귤",
+          "가정용 감귤"
+        ],
+        "customerHtml": "<div lang=\"ko\" style=\"max-width:860px;margin:auto;background:#faf9f3;color:#27372b;font-family:Arial,'Malgun Gothic',sans-serif;word-break:keep-all;line-height:1.7\"><div style=\"padding:36px 24px\"><p style=\"margin:0;font-size:14px;letter-spacing:2px\">모두의숲 · 선택 가이드</p><h2 style=\"font-size:32px;line-height:1.35;margin:18px 0\">제주 감귤 중대과 대과 로얄과 옵션 선택</h2><p style=\"font-size:21px;margin:0\">과일 크기와 실제 중량, 두 가지로 고르세요.</p></div><div style=\"padding:28px 24px;background:white\"><h3 style=\"font-size:24px;margin:0 0 16px\">선택 정보를 한눈에</h3><table style=\"width:100%;border-collapse:collapse;font-size:18px\"><tr><th style=\"padding:16px 10px;text-align:left;border-bottom:1px solid #deded4\">3kg 중대과</th><td style=\"padding:16px 10px;border-bottom:1px solid #deded4\">실과일 2.5kg</td></tr><tr><th style=\"padding:16px 10px;text-align:left;border-bottom:1px solid #deded4\">5kg 대과</th><td style=\"padding:16px 10px;border-bottom:1px solid #deded4\">실과일 4.5kg</td></tr><tr><th style=\"padding:16px 10px;text-align:left;border-bottom:1px solid #deded4\">5kg 중대과</th><td style=\"padding:16px 10px;border-bottom:1px solid #deded4\">실과일 4.5kg</td></tr><tr><th style=\"padding:16px 10px;text-align:left;border-bottom:1px solid #deded4\">5kg 로얄과</th><td style=\"padding:16px 10px;border-bottom:1px solid #deded4\">실과일 4.5kg</td></tr></table><p style=\"font-size:14px;color:#5e685f\">현재 등록 옵션 기준 안내입니다. 판매가는 옵션 선택창에서 확인해 주세요.</p></div><div style=\"padding:28px 24px\"><h3 style=\"font-size:23px;margin:0 0 12px\">주문 전에 확인하세요</h3><p style=\"font-size:17px\">기본 무료 · 제주 3,000원 · 그 외 도서 7,000원. 최종 배송비는 주소 입력 후 확인하세요.</p><p style=\"font-size:16px\">선택한 옵션과 상품 고시, 구성 및 배송 안내를 함께 확인해 주세요. 수령한 상품에 문제가 있으면 상품과 포장 상태 사진을 남기고 판매자 문의로 연락해 주세요.</p></div></div>",
+        "publishAllowed": false
+      }
+    },
+    {
+      "id": "smartstore-13881593947",
+      "platform": "smartstore",
+      "sellerProductId": "13881593947",
+      "consumerProductId": "13881593947",
+      "url": "https://smartstore.naver.com/forest4us/products/13881593947",
+      "linkStatus": "current",
+      "name": "베니하루카 꿀고구마",
+      "snapshotPrice": 6900,
+      "snapshotAt": "2026-12-01T18:49:00+09:00",
+      "current": {
+        "title": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "selectedOption": {
+          "status": "current",
+          "value": "대표 표시가 / 옵션별 가격 상이",
+          "evidenceIds": [
+            "live-20261202-smartstore-13881593947"
+          ],
+          "checkedAt": "2026-12-02"
+        },
+        "salePrice": {
+          "status": "current",
+          "value": 12900,
+          "evidenceIds": [
+            "live-20261202-smartstore-13881593947"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "shipping": {
+          "status": "current",
+          "value": 0,
+          "evidenceIds": [
+            "live-20261202-smartstore-13881593947"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "deliveredTotal": {
+          "status": "current",
+          "value": 12900,
+          "evidenceIds": [
+            "live-20261202-smartstore-13881593947"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "stock": {
+          "status": "unknown",
+          "value": null,
+          "unit": "units",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "promotionConditions": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "optionRows": [
+          {
+            "option": "2kg 한입",
+            "price": 5900,
+            "declaredActualWeight": null,
+            "status": "current",
+            "observedAt": "2026-12-02"
+          },
+          {
+            "option": "3kg 한입",
+            "price": 12900,
+            "declaredActualWeight": null,
+            "status": "current",
+            "observedAt": "2026-12-02"
+          },
+          {
+            "option": "3kg 특대",
+            "price": 12900,
+            "declaredActualWeight": null,
+            "status": "current",
+            "observedAt": "2026-12-02"
+          },
+          {
+            "option": "3kg 특상",
+            "price": 14900,
+            "declaredActualWeight": null,
+            "status": "current",
+            "observedAt": "2026-12-02"
+          }
+        ],
+        "islandShipping": {
+          "status": "current",
+          "value": 30000,
+          "unit": "KRW",
+          "evidenceIds": [
+            "live-20261202-smartstore-13881593947"
+          ]
+        }
+      },
+      "issues": [
+        "도서 추가배송비 각30,000원 표시: 오설정 여부 확인 후 수정",
+        "비세척 속성 ↔ 세척고구마 태그 충돌",
+        "실온 보관 속성 ↔ 소비기한 문구 냉장 충돌"
+      ],
+      "priority": "P0",
+      "conflicts": [],
+      "specs": [],
+      "reviewStatus": "live_price_and_link_verified_content_review_pending",
+      "improvement": {
+        "status": "수정안 준비 완료 · 원격 반영 대기",
+        "proposedTitle": "고구마 한입 특대 특상 2kg 3kg 옵션 선택",
+        "keywords": [
+          "한입 고구마",
+          "특상 고구마",
+          "특대 고구마"
+        ],
+        "customerHtml": "<div lang=\"ko\" style=\"max-width:860px;margin:auto;background:#faf9f3;color:#27372b;font-family:Arial,'Malgun Gothic',sans-serif;word-break:keep-all;line-height:1.7\"><div style=\"padding:36px 24px\"><p style=\"margin:0;font-size:14px;letter-spacing:2px\">모두의숲 · 선택 가이드</p><h2 style=\"font-size:32px;line-height:1.35;margin:18px 0\">고구마 한입 특대 특상 2kg 3kg 옵션 선택</h2><p style=\"font-size:21px;margin:0\">한입부터 특상까지, 필요한 옵션을 먼저 고르세요.</p></div><div style=\"padding:28px 24px;background:white\"><h3 style=\"font-size:24px;margin:0 0 16px\">선택 정보를 한눈에</h3><table style=\"width:100%;border-collapse:collapse;font-size:18px\"><tr><th style=\"padding:16px 10px;text-align:left;border-bottom:1px solid #deded4\">2kg 한입</th><td style=\"padding:16px 10px;border-bottom:1px solid #deded4\">등록 중량 2kg</td></tr><tr><th style=\"padding:16px 10px;text-align:left;border-bottom:1px solid #deded4\">3kg 한입</th><td style=\"padding:16px 10px;border-bottom:1px solid #deded4\">등록 중량 3kg</td></tr><tr><th style=\"padding:16px 10px;text-align:left;border-bottom:1px solid #deded4\">3kg 특대</th><td style=\"padding:16px 10px;border-bottom:1px solid #deded4\">등록 중량 3kg</td></tr><tr><th style=\"padding:16px 10px;text-align:left;border-bottom:1px solid #deded4\">3kg 특상</th><td style=\"padding:16px 10px;border-bottom:1px solid #deded4\">등록 중량 3kg</td></tr></table><p style=\"font-size:14px;color:#5e685f\">현재 등록 옵션 기준 안내입니다. 판매가는 옵션 선택창에서 확인해 주세요.</p></div><div style=\"padding:28px 24px\"><h3 style=\"font-size:23px;margin:0 0 12px\">주문 전에 확인하세요</h3><p style=\"font-size:17px\">지역별 주문 가능 여부와 배송비는 구매 전 판매자 안내를 확인해 주세요.</p><p style=\"font-size:16px\">선택한 옵션과 상품 고시, 구성 및 배송 안내를 함께 확인해 주세요. 수령한 상품에 문제가 있으면 상품과 포장 상태 사진을 남기고 판매자 문의로 연락해 주세요.</p></div></div>",
+        "publishAllowed": false
+      }
+    },
+    {
+      "id": "smartstore-13888908580",
+      "platform": "smartstore",
+      "sellerProductId": "13888908580",
+      "consumerProductId": null,
+      "url": "https://smartstore.naver.com/forest4us/products/13888908580",
+      "linkStatus": "snapshot",
+      "name": "제주 타이벡 노지감귤 조생",
+      "snapshotPrice": 9900,
+      "snapshotAt": "2026-12-01T18:49:00+09:00",
+      "current": {
+        "title": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "selectedOption": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "salePrice": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "shipping": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "deliveredTotal": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "stock": {
+          "status": "unknown",
+          "value": null,
+          "unit": "units",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "promotionConditions": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "optionRows": [],
+        "accessStatus": "로그인 리다이렉트로 현재 직접 옵션 확인 불가",
+        "relatedCardPrice": {
+          "value": 9900,
+          "status": "current_related_card_only",
+          "note": "다른 상품의 관련 상품 카드에서만 확인. 선택 옵션 실가격 아님"
+        }
+      },
+      "issues": [],
+      "priority": "P1",
+      "conflicts": [],
+      "specs": [],
+      "reviewStatus": "inventory_snapshot_ready",
+      "improvement": {
+        "status": "수정안 준비 완료 · 원격 반영 대기",
+        "proposedTitle": "제주 타이벡 노지감귤 3kg 5kg",
+        "keywords": [
+          "겨울 귤",
+          "감귤 간식",
+          "제철 과일"
+        ],
+        "customerHtml": "<div lang=\"ko\" style=\"max-width:860px;margin:auto;background:#faf8f1;color:#243b2e;font-family:Arial,'Malgun Gothic',sans-serif;line-height:1.65;word-break:keep-all\"><div style=\"padding:36px 24px 30px;border-bottom:1px solid #d8dfd4\"><div style=\"font-size:14px;letter-spacing:1px\">모두의 숲 · 제주 타이벡 노지감귤</div><h2 style=\"font-size:32px;line-height:1.35;margin:18px 0\">타이벡 감귤,<br>우리 집에 맞는 한 상자.</h2><p style=\"font-size:17px;margin:0\">제주 타이벡 노지감귤의 중량과 선택 구성을 확인하세요.</p><div style=\"display:flex;flex-wrap:wrap;gap:8px;margin:22px 0\"><span style=\"display:inline-block;border:1px solid #526d58;border-radius:24px;padding:8px 22px;font-size:18px;font-weight:700\">3kg</span><span style=\"display:inline-block;border:1px solid #526d58;border-radius:24px;padding:8px 22px;font-size:18px;font-weight:700\">5kg</span></div></div><div style=\"padding:28px 24px;background:#fff\"><h3 style=\"font-size:23px;margin:0 0 18px\">선택 전에 한눈에</h3><table style=\"width:100%;border-collapse:collapse;font-size:17px\"><tbody><tr><th scope=\"row\" style=\"text-align:left;width:34%;padding:14px 8px;border-bottom:1px solid #e5e9e1;color:#526357\">산지</th><td style=\"padding:14px 8px;border-bottom:1px solid #e5e9e1;font-weight:700\">제주</td></tr><tr><th scope=\"row\" style=\"text-align:left;width:34%;padding:14px 8px;border-bottom:1px solid #e5e9e1;color:#526357\">상품 구분</th><td style=\"padding:14px 8px;border-bottom:1px solid #e5e9e1;font-weight:700\">타이벡 노지감귤</td></tr><tr><th scope=\"row\" style=\"text-align:left;width:34%;padding:14px 8px;border-bottom:1px solid #e5e9e1;color:#526357\">선택 중량</th><td style=\"padding:14px 8px;border-bottom:1px solid #e5e9e1;font-weight:700\">3kg / 5kg</td></tr></tbody></table></div><div style=\"padding:28px 24px\"><h3 style=\"font-size:23px;margin:0 0 16px\">주문 전, 세 가지만</h3><div style=\"display:flex;gap:14px;align-items:baseline;margin:16px 0\"><strong style=\"font-size:26px;color:#7c8e76\">01</strong><p style=\"font-size:17px;margin:0\">3kg와 5kg 중 선택 중량을 확인하세요.</p></div><div style=\"display:flex;gap:14px;align-items:baseline;margin:16px 0\"><strong style=\"font-size:26px;color:#7c8e76\">02</strong><p style=\"font-size:17px;margin:0\">실제 알 크기와 선별 기준 안내를 확인하세요.</p></div><div style=\"display:flex;gap:14px;align-items:baseline;margin:16px 0\"><strong style=\"font-size:26px;color:#7c8e76\">03</strong><p style=\"font-size:17px;margin:0\">일반 노지감귤과 구분된 상품 옵션인지 확인하세요.</p></div><p style=\"font-size:14px;color:#57655b;margin-top:24px\">현재 판매가·배송비·출고일과 교환·반품 조건은 상품의 선택 옵션 및 판매자 안내를 확인해 주세요.</p></div></div>",
+        "publishAllowed": false
+      }
+    },
+    {
+      "id": "smartstore-13890550089",
+      "platform": "smartstore",
+      "sellerProductId": "13890550089",
+      "consumerProductId": null,
+      "url": "https://smartstore.naver.com/forest4us/products/13890550089",
+      "linkStatus": "snapshot",
+      "name": "제주 황금향",
+      "snapshotPrice": 14900,
+      "snapshotAt": "2026-12-01T18:49:00+09:00",
+      "current": {
+        "title": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "selectedOption": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "salePrice": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "shipping": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "deliveredTotal": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "stock": {
+          "status": "unknown",
+          "value": null,
+          "unit": "units",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "promotionConditions": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "optionRows": [],
+        "accessStatus": "로그인 리다이렉트로 현재 직접 옵션 확인 불가",
+        "relatedCardPrice": {
+          "value": 14900,
+          "status": "current_related_card_only",
+          "note": "다른 상품의 관련 상품 카드에서만 확인. 선택 옵션 실가격 아님"
+        }
+      },
+      "issues": [],
+      "priority": "P1",
+      "conflicts": [],
+      "specs": [],
+      "reviewStatus": "inventory_snapshot_ready",
+      "improvement": {
+        "status": "수정안 준비 완료 · 원격 반영 대기",
+        "proposedTitle": "제주 황금향 3kg",
+        "keywords": [
+          "만감류",
+          "겨울 과일",
+          "황금향 과일"
+        ],
+        "customerHtml": "<div lang=\"ko\" style=\"max-width:860px;margin:auto;background:#faf8f1;color:#243b2e;font-family:Arial,'Malgun Gothic',sans-serif;line-height:1.65;word-break:keep-all\"><div style=\"padding:36px 24px 30px;border-bottom:1px solid #d8dfd4\"><div style=\"font-size:14px;letter-spacing:1px\">모두의 숲 · 제주 황금향</div><h2 style=\"font-size:32px;line-height:1.35;margin:18px 0\">황금향 한 상자,<br>3kg로 선택하세요.</h2><p style=\"font-size:17px;margin:0\">제주 황금향 3kg. 옵션과 포장 구성을 확인하고 선택하세요.</p><div style=\"display:flex;flex-wrap:wrap;gap:8px;margin:22px 0\"><span style=\"display:inline-block;border:1px solid #526d58;border-radius:24px;padding:8px 22px;font-size:18px;font-weight:700\">3kg</span></div></div><div style=\"padding:28px 24px;background:#fff\"><h3 style=\"font-size:23px;margin:0 0 18px\">선택 전에 한눈에</h3><table style=\"width:100%;border-collapse:collapse;font-size:17px\"><tbody><tr><th scope=\"row\" style=\"text-align:left;width:34%;padding:14px 8px;border-bottom:1px solid #e5e9e1;color:#526357\">산지</th><td style=\"padding:14px 8px;border-bottom:1px solid #e5e9e1;font-weight:700\">제주</td></tr><tr><th scope=\"row\" style=\"text-align:left;width:34%;padding:14px 8px;border-bottom:1px solid #e5e9e1;color:#526357\">품종</th><td style=\"padding:14px 8px;border-bottom:1px solid #e5e9e1;font-weight:700\">황금향</td></tr><tr><th scope=\"row\" style=\"text-align:left;width:34%;padding:14px 8px;border-bottom:1px solid #e5e9e1;color:#526357\">선택 중량</th><td style=\"padding:14px 8px;border-bottom:1px solid #e5e9e1;font-weight:700\">3kg</td></tr></tbody></table></div><div style=\"padding:28px 24px\"><h3 style=\"font-size:23px;margin:0 0 16px\">주문 전, 세 가지만</h3><div style=\"display:flex;gap:14px;align-items:baseline;margin:16px 0\"><strong style=\"font-size:26px;color:#7c8e76\">01</strong><p style=\"font-size:17px;margin:0\">3kg 기준의 크기와 개수 안내를 확인하세요.</p></div><div style=\"display:flex;gap:14px;align-items:baseline;margin:16px 0\"><strong style=\"font-size:26px;color:#7c8e76\">02</strong><p style=\"font-size:17px;margin:0\">사진 속 세 알은 실제 발송 개수 안내가 아닙니다.</p></div><div style=\"display:flex;gap:14px;align-items:baseline;margin:16px 0\"><strong style=\"font-size:26px;color:#7c8e76\">03</strong><p style=\"font-size:17px;margin:0\">선물 포장 여부와 배송 안내를 확인하세요.</p></div><p style=\"font-size:14px;color:#57655b;margin-top:24px\">현재 판매가·배송비·출고일과 교환·반품 조건은 상품의 선택 옵션 및 판매자 안내를 확인해 주세요.</p></div></div>",
+        "publishAllowed": false
+      }
+    },
+    {
+      "id": "coupang-16486909615",
+      "platform": "coupang",
+      "sellerProductId": "16486909615",
+      "consumerProductId": "9842972550",
+      "url": "https://www.coupang.com/vp/products/9842972550?itemId=29484125916&vendorItemId=96422565242",
+      "linkStatus": "current",
+      "name": "크리스마스 트리 180cm",
+      "snapshotPrice": 54900,
+      "snapshotAt": "2026-12-01T18:49:00+09:00",
+      "current": {
+        "title": {
+          "status": "current",
+          "value": "180cm 풍성한 대형 트리 300구 전구 세트 셀프데코 크리스마스 츄리 실외 거실 가정 DIY 사무실 실내",
+          "evidenceIds": [
+            "live-20261202-coupang-16486909615"
+          ],
+          "checkedAt": "2026-12-02"
+        },
+        "selectedOption": {
+          "status": "current",
+          "value": "180cm / 그린",
+          "evidenceIds": [
+            "live-20261202-coupang-16486909615"
+          ],
+          "checkedAt": "2026-12-02"
+        },
+        "salePrice": {
+          "status": "current",
+          "value": 54900,
+          "evidenceIds": [
+            "live-20261202-coupang-16486909615"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "shipping": {
+          "status": "current",
+          "value": 0,
+          "evidenceIds": [
+            "live-20261202-coupang-16486909615"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "deliveredTotal": {
+          "status": "current",
+          "value": 54900,
+          "evidenceIds": [
+            "live-20261202-coupang-16486909615"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "stock": {
+          "status": "unknown",
+          "value": null,
+          "unit": "units",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "promotionConditions": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "optionRows": [],
+        "islandShipping": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [
+            "live-20261202-coupang-16486909615"
+          ]
+        }
+      },
+      "issues": [],
+      "priority": "P1",
+      "conflicts": [],
+      "specs": [],
+      "reviewStatus": "live_price_and_link_verified_content_review_pending",
+      "improvement": {
+        "status": "수정안 준비 완료 · 원격 반영 대기",
+        "proposedTitle": "크리스마스트리 180cm 그린 300구 전구 세트",
+        "keywords": [
+          "180cm 크리스마스트리",
+          "그린 트리",
+          "300구 전구 세트"
+        ],
+        "customerHtml": "<div lang=\"ko\" style=\"max-width:860px;margin:auto;background:#faf9f3;color:#27372b;font-family:Arial,'Malgun Gothic',sans-serif;word-break:keep-all;line-height:1.7\"><div style=\"padding:36px 24px\"><p style=\"margin:0;font-size:14px;letter-spacing:2px\">모두의숲 · 선택 가이드</p><h2 style=\"font-size:32px;line-height:1.35;margin:18px 0\">크리스마스트리 180cm 그린 300구 전구 세트</h2><p style=\"font-size:21px;margin:0\">180cm 트리와 300구 전구, 구성부터 확인하세요.</p></div><div style=\"padding:28px 24px;background:white\"><h3 style=\"font-size:24px;margin:0 0 16px\">선택 정보를 한눈에</h3><table style=\"width:100%;border-collapse:collapse;font-size:18px\"><tr><th style=\"padding:16px 10px;text-align:left;border-bottom:1px solid #deded4\">선택 옵션</th><td style=\"padding:16px 10px;border-bottom:1px solid #deded4\">180cm · 그린</td></tr><tr><th style=\"padding:16px 10px;text-align:left;border-bottom:1px solid #deded4\">제목상 구성</th><td style=\"padding:16px 10px;border-bottom:1px solid #deded4\">300구 전구 세트</td></tr></table><p style=\"font-size:14px;color:#5e685f\">현재 등록 옵션 기준 안내입니다. 판매가는 옵션 선택창에서 확인해 주세요.</p></div><div style=\"padding:28px 24px\"><h3 style=\"font-size:23px;margin:0 0 12px\">주문 전에 확인하세요</h3><p style=\"font-size:17px\">현재 선택 옵션 기본 배송비 무료. 최종 배송 조건은 주문 화면을 확인하세요.</p><p style=\"font-size:16px\">선택한 옵션과 상품 고시, 구성 및 배송 안내를 함께 확인해 주세요. 수령한 상품에 문제가 있으면 상품과 포장 상태 사진을 남기고 판매자 문의로 연락해 주세요.</p></div></div>",
+        "publishAllowed": false
+      }
+    },
+    {
+      "id": "coupang-16486895345",
+      "platform": "coupang",
+      "sellerProductId": "16486895345",
+      "consumerProductId": "9854254211",
+      "url": "https://www.coupang.com/vp/products/9854254211?itemId=29515619410&vendorItemId=96422530206",
+      "linkStatus": "current",
+      "name": "SUV 트렁크 정리함",
+      "snapshotPrice": 29700,
+      "snapshotAt": "2026-12-01T18:49:00+09:00",
+      "current": {
+        "title": {
+          "status": "current",
+          "value": "아트로마 자동차 트렁크 정리함 차량용 수납함 접이식 SUV 세단 캠핑 박스 판재내장 2칸 뚜껑형",
+          "evidenceIds": [
+            "live-20261202-coupang-16486895345"
+          ],
+          "checkedAt": "2026-12-02"
+        },
+        "selectedOption": {
+          "status": "current",
+          "value": "더블 / 블랙",
+          "evidenceIds": [
+            "live-20261202-coupang-16486895345"
+          ],
+          "checkedAt": "2026-12-02"
+        },
+        "salePrice": {
+          "status": "current",
+          "value": 29700,
+          "evidenceIds": [
+            "live-20261202-coupang-16486895345"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "shipping": {
+          "status": "current",
+          "value": 0,
+          "evidenceIds": [
+            "live-20261202-coupang-16486895345"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "deliveredTotal": {
+          "status": "current",
+          "value": 29700,
+          "evidenceIds": [
+            "live-20261202-coupang-16486895345"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "stock": {
+          "status": "unknown",
+          "value": null,
+          "unit": "units",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "promotionConditions": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "optionRows": [],
+        "islandShipping": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [
+            "live-20261202-coupang-16486895345"
+          ]
+        }
+      },
+      "issues": [],
+      "priority": "P1",
+      "conflicts": [],
+      "specs": [
+        {
+          "source": "현재 필수고시",
+          "double": "40×19×30cm",
+          "single": "20×20×30cm",
+          "status": "current",
+          "physicalMeasurementVerified": false
+        }
+      ],
+      "reviewStatus": "live_price_and_link_verified_content_review_pending",
+      "improvement": {
+        "status": "수정안 준비 완료 · 원격 반영 대기",
+        "proposedTitle": "아트로마 트렁크 정리함 더블 블랙 2칸 뚜껑형",
+        "keywords": [
+          "트렁크 정리함",
+          "2칸 수납함",
+          "뚜껑형 정리함",
+          "접이식 수납함"
+        ],
+        "customerHtml": "<div lang=\"ko\" style=\"max-width:860px;margin:auto;background:#faf9f3;color:#27372b;font-family:Arial,'Malgun Gothic',sans-serif;word-break:keep-all;line-height:1.7\"><div style=\"padding:36px 24px\"><p style=\"margin:0;font-size:14px;letter-spacing:2px\">모두의숲 · 선택 가이드</p><h2 style=\"font-size:32px;line-height:1.35;margin:18px 0\">아트로마 트렁크 정리함 더블 블랙 2칸 뚜껑형</h2><p style=\"font-size:21px;margin:0\">두 칸으로 나누고, 두 뚜껑으로 덮으세요.</p></div><div style=\"padding:28px 24px;background:white\"><h3 style=\"font-size:24px;margin:0 0 16px\">선택 정보를 한눈에</h3><table style=\"width:100%;border-collapse:collapse;font-size:18px\"><tr><th style=\"padding:16px 10px;text-align:left;border-bottom:1px solid #deded4\">선택 옵션</th><td style=\"padding:16px 10px;border-bottom:1px solid #deded4\">더블 · 블랙</td></tr><tr><th style=\"padding:16px 10px;text-align:left;border-bottom:1px solid #deded4\">더블 등록 규격</th><td style=\"padding:16px 10px;border-bottom:1px solid #deded4\">40 × 19 × 30cm</td></tr><tr><th style=\"padding:16px 10px;text-align:left;border-bottom:1px solid #deded4\">다른 옵션 참고</th><td style=\"padding:16px 10px;border-bottom:1px solid #deded4\">싱글 20 × 20 × 30cm</td></tr></table><p style=\"font-size:14px;color:#5e685f\">현재 등록 옵션 기준 안내입니다. 판매가는 옵션 선택창에서 확인해 주세요.</p></div><div style=\"padding:28px 24px\"><h3 style=\"font-size:23px;margin:0 0 12px\">주문 전에 확인하세요</h3><p style=\"font-size:17px\">현재 선택 옵션 기본 배송비 무료. 최종 배송 조건은 주문 화면을 확인하세요.</p><p style=\"font-size:16px\">선택한 옵션과 상품 고시, 구성 및 배송 안내를 함께 확인해 주세요. 수령한 상품에 문제가 있으면 상품과 포장 상태 사진을 남기고 판매자 문의로 연락해 주세요.</p></div></div>",
+        "publishAllowed": false
+      }
+    },
+    {
+      "id": "coupang-16485967117",
+      "platform": "coupang",
+      "sellerProductId": "16485967117",
+      "consumerProductId": "9853069721",
+      "url": "https://www.coupang.com/vp/products/9853069721?itemId=29513019106&vendorItemId=96420022882",
+      "linkStatus": "current",
+      "name": "차량 전면 하프 커버",
+      "snapshotPrice": 18900,
+      "snapshotAt": "2026-12-01T18:49:00+09:00",
+      "current": {
+        "title": {
+          "status": "current",
+          "value": "모두의숲 4중방수 차량 전면 하프커버",
+          "evidenceIds": [
+            "live-20261202-coupang-16485967117"
+          ],
+          "checkedAt": "2026-12-02"
+        },
+        "selectedOption": {
+          "status": "current",
+          "value": "확인된 기본 옵션",
+          "evidenceIds": [
+            "live-20261202-coupang-16485967117"
+          ],
+          "checkedAt": "2026-12-02"
+        },
+        "salePrice": {
+          "status": "current",
+          "value": 18900,
+          "evidenceIds": [
+            "live-20261202-coupang-16485967117"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "shipping": {
+          "status": "current",
+          "value": 0,
+          "evidenceIds": [
+            "live-20261202-coupang-16485967117"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "deliveredTotal": {
+          "status": "current",
+          "value": 18900,
+          "evidenceIds": [
+            "live-20261202-coupang-16485967117"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "stock": {
+          "status": "unknown",
+          "value": null,
+          "unit": "units",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "promotionConditions": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "optionRows": [],
+        "islandShipping": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [
+            "live-20261202-coupang-16485967117"
+          ]
+        }
+      },
+      "issues": [],
+      "priority": "P1",
+      "conflicts": [],
+      "specs": [],
+      "reviewStatus": "live_price_and_link_verified_content_review_pending",
+      "improvement": {
+        "status": "수정안 준비 완료 · 원격 반영 대기",
+        "proposedTitle": "모두의숲 차량 전면 하프커버",
+        "keywords": [
+          "차량 하프커버",
+          "차량 전면 커버"
+        ],
+        "customerHtml": "<div lang=\"ko\" style=\"max-width:860px;margin:auto;background:#faf9f3;color:#27372b;font-family:Arial,'Malgun Gothic',sans-serif;word-break:keep-all;line-height:1.7\"><div style=\"padding:36px 24px\"><p style=\"margin:0;font-size:14px;letter-spacing:2px\">모두의숲 · 선택 가이드</p><h2 style=\"font-size:32px;line-height:1.35;margin:18px 0\">모두의숲 차량 전면 하프커버</h2><p style=\"font-size:21px;margin:0\">차량 전면을 덮는 하프커버.</p></div><div style=\"padding:28px 24px;background:white\"><h3 style=\"font-size:24px;margin:0 0 16px\">선택 정보를 한눈에</h3><table style=\"width:100%;border-collapse:collapse;font-size:18px\"><tr><th style=\"padding:16px 10px;text-align:left;border-bottom:1px solid #deded4\">상품 형태</th><td style=\"padding:16px 10px;border-bottom:1px solid #deded4\">차량 전면 하프커버</td></tr></table><p style=\"font-size:14px;color:#5e685f\">현재 등록 옵션 기준 안내입니다. 판매가는 옵션 선택창에서 확인해 주세요.</p></div><div style=\"padding:28px 24px\"><h3 style=\"font-size:23px;margin:0 0 12px\">주문 전에 확인하세요</h3><p style=\"font-size:17px\">현재 선택 옵션 기본 배송비 무료. 최종 배송 조건은 주문 화면을 확인하세요.</p><p style=\"font-size:16px\">선택한 옵션과 상품 고시, 구성 및 배송 안내를 함께 확인해 주세요. 수령한 상품에 문제가 있으면 상품과 포장 상태 사진을 남기고 판매자 문의로 연락해 주세요.</p></div></div>",
+        "publishAllowed": false
+      }
+    },
+    {
+      "id": "coupang-16470255288",
+      "platform": "coupang",
+      "sellerProductId": "16470255288",
+      "consumerProductId": null,
+      "url": null,
+      "linkStatus": "unknown",
+      "name": "제주 황금향",
+      "snapshotPrice": 14900,
+      "snapshotAt": "2026-12-01T18:49:00+09:00",
+      "current": {
+        "title": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "selectedOption": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "salePrice": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "shipping": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "deliveredTotal": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "stock": {
+          "status": "unknown",
+          "value": null,
+          "unit": "units",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "promotionConditions": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "optionRows": []
+      },
+      "issues": [],
+      "priority": "P1",
+      "conflicts": [],
+      "specs": [],
+      "reviewStatus": "inventory_snapshot_ready",
+      "improvement": {
+        "status": "수정안 준비 완료 · 원격 반영 대기",
+        "proposedTitle": "제주 황금향 3kg",
+        "keywords": [
+          "만감류",
+          "겨울 과일",
+          "황금향 과일"
+        ],
+        "customerHtml": "<div lang=\"ko\" style=\"max-width:860px;margin:auto;background:#faf8f1;color:#243b2e;font-family:Arial,'Malgun Gothic',sans-serif;line-height:1.65;word-break:keep-all\"><div style=\"padding:36px 24px 30px;border-bottom:1px solid #d8dfd4\"><div style=\"font-size:14px;letter-spacing:1px\">디어러스 · 제주 황금향</div><h2 style=\"font-size:32px;line-height:1.35;margin:18px 0\">황금향 한 상자,<br>3kg로 선택하세요.</h2><p style=\"font-size:17px;margin:0\">제주 황금향 3kg. 옵션과 포장 구성을 확인하고 선택하세요.</p><div style=\"display:flex;flex-wrap:wrap;gap:8px;margin:22px 0\"><span style=\"display:inline-block;border:1px solid #526d58;border-radius:24px;padding:8px 22px;font-size:18px;font-weight:700\">3kg</span></div></div><div style=\"padding:28px 24px;background:#fff\"><h3 style=\"font-size:23px;margin:0 0 18px\">선택 전에 한눈에</h3><table style=\"width:100%;border-collapse:collapse;font-size:17px\"><tbody><tr><th scope=\"row\" style=\"text-align:left;width:34%;padding:14px 8px;border-bottom:1px solid #e5e9e1;color:#526357\">산지</th><td style=\"padding:14px 8px;border-bottom:1px solid #e5e9e1;font-weight:700\">제주</td></tr><tr><th scope=\"row\" style=\"text-align:left;width:34%;padding:14px 8px;border-bottom:1px solid #e5e9e1;color:#526357\">품종</th><td style=\"padding:14px 8px;border-bottom:1px solid #e5e9e1;font-weight:700\">황금향</td></tr><tr><th scope=\"row\" style=\"text-align:left;width:34%;padding:14px 8px;border-bottom:1px solid #e5e9e1;color:#526357\">선택 중량</th><td style=\"padding:14px 8px;border-bottom:1px solid #e5e9e1;font-weight:700\">3kg</td></tr></tbody></table></div><div style=\"padding:28px 24px\"><h3 style=\"font-size:23px;margin:0 0 16px\">주문 전, 세 가지만</h3><div style=\"display:flex;gap:14px;align-items:baseline;margin:16px 0\"><strong style=\"font-size:26px;color:#7c8e76\">01</strong><p style=\"font-size:17px;margin:0\">3kg 기준의 크기와 개수 안내를 확인하세요.</p></div><div style=\"display:flex;gap:14px;align-items:baseline;margin:16px 0\"><strong style=\"font-size:26px;color:#7c8e76\">02</strong><p style=\"font-size:17px;margin:0\">사진 속 세 알은 실제 발송 개수 안내가 아닙니다.</p></div><div style=\"display:flex;gap:14px;align-items:baseline;margin:16px 0\"><strong style=\"font-size:26px;color:#7c8e76\">03</strong><p style=\"font-size:17px;margin:0\">선물 포장 여부와 배송 안내를 확인하세요.</p></div><p style=\"font-size:14px;color:#57655b;margin-top:24px\">현재 판매가·배송비·출고일과 교환·반품 조건은 상품의 선택 옵션 및 판매자 안내를 확인해 주세요.</p></div></div>",
+        "publishAllowed": false
+      }
+    },
+    {
+      "id": "coupang-16488625600",
+      "platform": "coupang",
+      "sellerProductId": "16488625600",
+      "consumerProductId": "9856007890",
+      "url": "https://www.coupang.com/vp/products/9856007890?itemId=29520370669&vendorItemId=96427126597",
+      "linkStatus": "current",
+      "name": "논산 설향딸기 1kg",
+      "snapshotPrice": 26900,
+      "snapshotAt": "2026-12-01T18:49:00+09:00",
+      "current": {
+        "title": {
+          "status": "current",
+          "value": "논산 설향딸기 산지직송 제철딸기 고당도 신선한 생딸기",
+          "evidenceIds": [
+            "live-20261202-coupang-16488625600"
+          ],
+          "checkedAt": "2026-12-02"
+        },
+        "selectedOption": {
+          "status": "current",
+          "value": "1kg 상 1개",
+          "evidenceIds": [
+            "live-20261202-coupang-16488625600"
+          ],
+          "checkedAt": "2026-12-02"
+        },
+        "salePrice": {
+          "status": "current",
+          "value": 26900,
+          "evidenceIds": [
+            "live-20261202-coupang-16488625600"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "shipping": {
+          "status": "current",
+          "value": 0,
+          "evidenceIds": [
+            "live-20261202-coupang-16488625600"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "deliveredTotal": {
+          "status": "current",
+          "value": 26900,
+          "evidenceIds": [
+            "live-20261202-coupang-16488625600"
+          ],
+          "checkedAt": "2026-12-02",
+          "unit": "KRW"
+        },
+        "stock": {
+          "status": "unknown",
+          "value": null,
+          "unit": "units",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "promotionConditions": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "optionRows": [
+          {
+            "option": "1kg 상 1개",
+            "price": 26900,
+            "declaredActualWeight": null,
+            "status": "current",
+            "observedAt": "2026-12-02"
+          }
+        ],
+        "islandShipping": {
+          "status": "current",
+          "value": 4000,
+          "unit": "KRW",
+          "evidenceIds": [
+            "live-20261202-coupang-16488625600"
+          ]
+        }
+      },
+      "issues": [
+        "필수 고시 박스 포함 중량 ↔ 총중량1000g·개당1kg 충돌 위험. 실제 과육 순중량 확인 전 임의 수정 금지"
+      ],
+      "priority": "P0",
+      "conflicts": [
+        {
+          "status": "needs_reconciliation",
+          "source": "shop_products updated 2026-11-30 22:47",
+          "detail": "구 카드16469753324/22900원/500g·800g 표시는 최신sales16488625600/1kg26900원과 충돌. 구 상품 판매중지 기록 존재",
+          "resolution": "최신 판매자 화면과 옵션별 등록번호를 확인하고 별도수정. 원본자동덮어쓰기금지"
+        }
+      ],
+      "specs": [],
+      "reviewStatus": "live_price_and_link_verified_content_review_pending",
+      "improvement": {
+        "status": "수정안 준비 완료 · 원격 반영 대기",
+        "proposedTitle": "논산 설향딸기 1kg 상",
+        "keywords": [
+          "생딸기",
+          "디저트 과일",
+          "과일 간식"
+        ],
+        "customerHtml": "<div lang=\"ko\" style=\"max-width:860px;margin:auto;color:#432b30;background:#fffaf7;font-family:Arial,'Malgun Gothic',sans-serif;word-break:keep-all;line-height:1.7\"><div style=\"padding:34px 24px 28px;border-bottom:1px solid #e5d9d2\"><p style=\"font-size:14px;letter-spacing:2px;margin:0;color:#9c304c\">충남 논산 · 설향</p><h2 style=\"font-size:34px;line-height:1.3;margin:15px 0\">논산 설향딸기</h2><p style=\"font-size:20px;margin:0\">1kg 상 옵션,<br>선택 정보를 먼저 확인하세요.</p></div><div style=\"padding:26px 24px;background:white\"><h3 style=\"font-size:24px;margin:0 0 14px\">선택 옵션</h3><table style=\"width:100%;border-collapse:collapse;font-size:18px\"><thead><tr style=\"background:#f9edef\"><th style=\"padding:12px;text-align:left\">등록 옵션명</th><th style=\"padding:12px;text-align:left\">구성 확인</th></tr></thead><tbody><tr><th style=\"padding:17px 10px;text-align:left;border-bottom:1px solid #e5d9d2\">1kg 상</th><td style=\"padding:17px 10px;border-bottom:1px solid #e5d9d2\">1kg 표기 옵션</td></tr></tbody></table><p style=\"font-size:14px;color:#70575d;margin-top:18px\">옵션명 기준 안내입니다. 현재 옵션별 판매가는 구매 선택창을 확인해 주세요.</p></div><div style=\"padding:26px 24px\"><h3 style=\"font-size:24px;margin:0 0 14px\">주문 전에 확인해 주세요</h3><p style=\"font-size:17px\"><b>중량 기준</b><br>포장 포함 여부 등 상세 중량 안내를 확인한 후 주문해 주세요.</p><p style=\"font-size:17px\"><b>배송 안내</b><br>주소와 선택 옵션에 따른 최종 배송비·도착 안내를 구매 화면에서 확인해 주세요.</p><p style=\"font-size:17px\"><b>수령 후 문의</b><br>상품 상태에 이상이 있다면 상품과 포장 상태 사진을 남기고 판매자 문의로 연락해 주세요. 접수·처리 기준은 기존 판매자 안내를 확인해 주세요.</p></div></div>",
+        "publishAllowed": false
+      }
+    },
+    {
+      "id": "coupang-16468547131",
+      "platform": "coupang",
+      "sellerProductId": "16468547131",
+      "consumerProductId": null,
+      "url": null,
+      "linkStatus": "unknown",
+      "name": "제주 타이벡 노지감귤",
+      "snapshotPrice": 9900,
+      "snapshotAt": "2026-12-01T18:49:00+09:00",
+      "current": {
+        "title": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "selectedOption": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "salePrice": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "shipping": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "deliveredTotal": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "stock": {
+          "status": "unknown",
+          "value": null,
+          "unit": "units",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "promotionConditions": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "optionRows": []
+      },
+      "issues": [],
+      "priority": "P1",
+      "conflicts": [],
+      "specs": [],
+      "reviewStatus": "inventory_snapshot_ready",
+      "improvement": {
+        "status": "수정안 준비 완료 · 원격 반영 대기",
+        "proposedTitle": "제주 타이벡 노지감귤 3kg 5kg",
+        "keywords": [
+          "겨울 귤",
+          "감귤 간식",
+          "제철 과일"
+        ],
+        "customerHtml": "<div lang=\"ko\" style=\"max-width:860px;margin:auto;background:#faf8f1;color:#243b2e;font-family:Arial,'Malgun Gothic',sans-serif;line-height:1.65;word-break:keep-all\"><div style=\"padding:36px 24px 30px;border-bottom:1px solid #d8dfd4\"><div style=\"font-size:14px;letter-spacing:1px\">디어러스 · 제주 타이벡 노지감귤</div><h2 style=\"font-size:32px;line-height:1.35;margin:18px 0\">타이벡 감귤,<br>우리 집에 맞는 한 상자.</h2><p style=\"font-size:17px;margin:0\">제주 타이벡 노지감귤의 중량과 선택 구성을 확인하세요.</p><div style=\"display:flex;flex-wrap:wrap;gap:8px;margin:22px 0\"><span style=\"display:inline-block;border:1px solid #526d58;border-radius:24px;padding:8px 22px;font-size:18px;font-weight:700\">3kg</span><span style=\"display:inline-block;border:1px solid #526d58;border-radius:24px;padding:8px 22px;font-size:18px;font-weight:700\">5kg</span></div></div><div style=\"padding:28px 24px;background:#fff\"><h3 style=\"font-size:23px;margin:0 0 18px\">선택 전에 한눈에</h3><table style=\"width:100%;border-collapse:collapse;font-size:17px\"><tbody><tr><th scope=\"row\" style=\"text-align:left;width:34%;padding:14px 8px;border-bottom:1px solid #e5e9e1;color:#526357\">산지</th><td style=\"padding:14px 8px;border-bottom:1px solid #e5e9e1;font-weight:700\">제주</td></tr><tr><th scope=\"row\" style=\"text-align:left;width:34%;padding:14px 8px;border-bottom:1px solid #e5e9e1;color:#526357\">상품 구분</th><td style=\"padding:14px 8px;border-bottom:1px solid #e5e9e1;font-weight:700\">타이벡 노지감귤</td></tr><tr><th scope=\"row\" style=\"text-align:left;width:34%;padding:14px 8px;border-bottom:1px solid #e5e9e1;color:#526357\">선택 중량</th><td style=\"padding:14px 8px;border-bottom:1px solid #e5e9e1;font-weight:700\">3kg / 5kg</td></tr></tbody></table></div><div style=\"padding:28px 24px\"><h3 style=\"font-size:23px;margin:0 0 16px\">주문 전, 세 가지만</h3><div style=\"display:flex;gap:14px;align-items:baseline;margin:16px 0\"><strong style=\"font-size:26px;color:#7c8e76\">01</strong><p style=\"font-size:17px;margin:0\">3kg와 5kg 중 선택 중량을 확인하세요.</p></div><div style=\"display:flex;gap:14px;align-items:baseline;margin:16px 0\"><strong style=\"font-size:26px;color:#7c8e76\">02</strong><p style=\"font-size:17px;margin:0\">실제 알 크기와 선별 기준 안내를 확인하세요.</p></div><div style=\"display:flex;gap:14px;align-items:baseline;margin:16px 0\"><strong style=\"font-size:26px;color:#7c8e76\">03</strong><p style=\"font-size:17px;margin:0\">일반 노지감귤과 구분된 상품 옵션인지 확인하세요.</p></div><p style=\"font-size:14px;color:#57655b;margin-top:24px\">현재 판매가·배송비·출고일과 교환·반품 조건은 상품의 선택 옵션 및 판매자 안내를 확인해 주세요.</p></div></div>",
+        "publishAllowed": false
+      }
+    },
+    {
+      "id": "coupang-16461600173",
+      "platform": "coupang",
+      "sellerProductId": "16461600173",
+      "consumerProductId": null,
+      "url": null,
+      "linkStatus": "unknown",
+      "name": "해남 베니하루카 꿀고구마",
+      "snapshotPrice": 6900,
+      "snapshotAt": "2026-12-01T18:49:00+09:00",
+      "current": {
+        "title": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "selectedOption": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "salePrice": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "shipping": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "deliveredTotal": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "stock": {
+          "status": "unknown",
+          "value": null,
+          "unit": "units",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "promotionConditions": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "optionRows": []
+      },
+      "issues": [],
+      "priority": "P1",
+      "conflicts": [],
+      "specs": [],
+      "reviewStatus": "inventory_snapshot_ready",
+      "improvement": {
+        "status": "수정안 준비 완료 · 원격 반영 대기",
+        "proposedTitle": "해남 베니하루카 고구마 2kg 3kg",
+        "keywords": [
+          "고구마 간식",
+          "군고구마 재료",
+          "찐고구마 재료"
+        ],
+        "customerHtml": "<div lang=\"ko\" style=\"max-width:860px;margin:auto;background:#faf8f1;color:#243b2e;font-family:Arial,'Malgun Gothic',sans-serif;line-height:1.65;word-break:keep-all\"><div style=\"padding:36px 24px 30px;border-bottom:1px solid #d8dfd4\"><div style=\"font-size:14px;letter-spacing:1px\">디어러스 · 해남 베니하루카 고구마</div><h2 style=\"font-size:32px;line-height:1.35;margin:18px 0\">2kg와 3kg,<br>필요한 만큼 고르세요.</h2><p style=\"font-size:17px;margin:0\">베니하루카 고구마. 선택 중량과 크기 구분을 먼저 확인하세요.</p><div style=\"display:flex;flex-wrap:wrap;gap:8px;margin:22px 0\"><span style=\"display:inline-block;border:1px solid #526d58;border-radius:24px;padding:8px 22px;font-size:18px;font-weight:700\">2kg</span><span style=\"display:inline-block;border:1px solid #526d58;border-radius:24px;padding:8px 22px;font-size:18px;font-weight:700\">3kg</span></div></div><div style=\"padding:28px 24px;background:#fff\"><h3 style=\"font-size:23px;margin:0 0 18px\">선택 전에 한눈에</h3><table style=\"width:100%;border-collapse:collapse;font-size:17px\"><tbody><tr><th scope=\"row\" style=\"text-align:left;width:34%;padding:14px 8px;border-bottom:1px solid #e5e9e1;color:#526357\">품종</th><td style=\"padding:14px 8px;border-bottom:1px solid #e5e9e1;font-weight:700\">베니하루카</td></tr><tr><th scope=\"row\" style=\"text-align:left;width:34%;padding:14px 8px;border-bottom:1px solid #e5e9e1;color:#526357\">산지</th><td style=\"padding:14px 8px;border-bottom:1px solid #e5e9e1;font-weight:700\">해남</td></tr><tr><th scope=\"row\" style=\"text-align:left;width:34%;padding:14px 8px;border-bottom:1px solid #e5e9e1;color:#526357\">선택 중량</th><td style=\"padding:14px 8px;border-bottom:1px solid #e5e9e1;font-weight:700\">2kg / 3kg</td></tr></tbody></table></div><div style=\"padding:28px 24px\"><h3 style=\"font-size:23px;margin:0 0 16px\">주문 전, 세 가지만</h3><div style=\"display:flex;gap:14px;align-items:baseline;margin:16px 0\"><strong style=\"font-size:26px;color:#7c8e76\">01</strong><p style=\"font-size:17px;margin:0\">2kg와 3kg의 옵션별 가격을 확인하세요.</p></div><div style=\"display:flex;gap:14px;align-items:baseline;margin:16px 0\"><strong style=\"font-size:26px;color:#7c8e76\">02</strong><p style=\"font-size:17px;margin:0\">크기·모양·선별 기준은 실제 상품 옵션을 확인하세요.</p></div><div style=\"display:flex;gap:14px;align-items:baseline;margin:16px 0\"><strong style=\"font-size:26px;color:#7c8e76\">03</strong><p style=\"font-size:17px;margin:0\">수령 후 보관과 조리 안내를 확인하세요.</p></div><p style=\"font-size:14px;color:#57655b;margin-top:24px\">현재 판매가·배송비·출고일과 교환·반품 조건은 상품의 선택 옵션 및 판매자 안내를 확인해 주세요.</p></div></div>",
+        "publishAllowed": false
+      }
+    },
+    {
+      "id": "coupang-16461587478",
+      "platform": "coupang",
+      "sellerProductId": "16461587478",
+      "consumerProductId": null,
+      "url": null,
+      "linkStatus": "unknown",
+      "name": "제주 노지감귤",
+      "snapshotPrice": 9900,
+      "snapshotAt": "2026-12-01T18:49:00+09:00",
+      "current": {
+        "title": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "selectedOption": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "salePrice": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "shipping": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "deliveredTotal": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "stock": {
+          "status": "unknown",
+          "value": null,
+          "unit": "units",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "promotionConditions": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "optionRows": []
+      },
+      "issues": [],
+      "priority": "P1",
+      "conflicts": [],
+      "specs": [],
+      "reviewStatus": "inventory_snapshot_ready",
+      "improvement": {
+        "status": "수정안 준비 완료 · 원격 반영 대기",
+        "proposedTitle": "제주 노지감귤 3kg 5kg",
+        "keywords": [
+          "겨울 과일",
+          "귤 간식",
+          "제철 감귤"
+        ],
+        "customerHtml": "<div lang=\"ko\" style=\"max-width:860px;margin:auto;background:#faf8f1;color:#243b2e;font-family:Arial,'Malgun Gothic',sans-serif;line-height:1.65;word-break:keep-all\"><div style=\"padding:36px 24px 30px;border-bottom:1px solid #d8dfd4\"><div style=\"font-size:14px;letter-spacing:1px\">디어러스 · 제주 노지감귤</div><h2 style=\"font-size:32px;line-height:1.35;margin:18px 0\">한 상자의 기준은<br>선택한 중량.</h2><p style=\"font-size:17px;margin:0\">제주 노지감귤. 필요한 양과 옵션을 먼저 확인하세요.</p><div style=\"display:flex;flex-wrap:wrap;gap:8px;margin:22px 0\"><span style=\"display:inline-block;border:1px solid #526d58;border-radius:24px;padding:8px 22px;font-size:18px;font-weight:700\">3kg</span><span style=\"display:inline-block;border:1px solid #526d58;border-radius:24px;padding:8px 22px;font-size:18px;font-weight:700\">5kg</span></div></div><div style=\"padding:28px 24px;background:#fff\"><h3 style=\"font-size:23px;margin:0 0 18px\">선택 전에 한눈에</h3><table style=\"width:100%;border-collapse:collapse;font-size:17px\"><tbody><tr><th scope=\"row\" style=\"text-align:left;width:34%;padding:14px 8px;border-bottom:1px solid #e5e9e1;color:#526357\">산지</th><td style=\"padding:14px 8px;border-bottom:1px solid #e5e9e1;font-weight:700\">제주</td></tr><tr><th scope=\"row\" style=\"text-align:left;width:34%;padding:14px 8px;border-bottom:1px solid #e5e9e1;color:#526357\">재배 구분</th><td style=\"padding:14px 8px;border-bottom:1px solid #e5e9e1;font-weight:700\">노지</td></tr><tr><th scope=\"row\" style=\"text-align:left;width:34%;padding:14px 8px;border-bottom:1px solid #e5e9e1;color:#526357\">선택 중량</th><td style=\"padding:14px 8px;border-bottom:1px solid #e5e9e1;font-weight:700\">3kg / 5kg</td></tr></tbody></table></div><div style=\"padding:28px 24px\"><h3 style=\"font-size:23px;margin:0 0 16px\">주문 전, 세 가지만</h3><div style=\"display:flex;gap:14px;align-items:baseline;margin:16px 0\"><strong style=\"font-size:26px;color:#7c8e76\">01</strong><p style=\"font-size:17px;margin:0\">선택 중량과 크기 구분을 확인하세요.</p></div><div style=\"display:flex;gap:14px;align-items:baseline;margin:16px 0\"><strong style=\"font-size:26px;color:#7c8e76\">02</strong><p style=\"font-size:17px;margin:0\">사진 속 개수와 실제 발송 개수는 구분해 확인하세요.</p></div><div style=\"display:flex;gap:14px;align-items:baseline;margin:16px 0\"><strong style=\"font-size:26px;color:#7c8e76\">03</strong><p style=\"font-size:17px;margin:0\">포장·출고·보관 안내를 확인하세요.</p></div><p style=\"font-size:14px;color:#57655b;margin-top:24px\">현재 판매가·배송비·출고일과 교환·반품 조건은 상품의 선택 옵션 및 판매자 안내를 확인해 주세요.</p></div></div>",
+        "publishAllowed": false
+      }
+    },
+    {
+      "id": "coupang-16461561010",
+      "platform": "coupang",
+      "sellerProductId": "16461561010",
+      "consumerProductId": null,
+      "url": null,
+      "linkStatus": "unknown",
+      "name": "경북 부사사과",
+      "snapshotPrice": 9900,
+      "snapshotAt": "2026-12-01T18:49:00+09:00",
+      "current": {
+        "title": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "selectedOption": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "salePrice": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "shipping": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "deliveredTotal": {
+          "status": "unknown",
+          "value": null,
+          "unit": "KRW",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "stock": {
+          "status": "unknown",
+          "value": null,
+          "unit": "units",
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "promotionConditions": {
+          "status": "unknown",
+          "value": null,
+          "unit": null,
+          "evidenceIds": [],
+          "checkedAt": null
+        },
+        "optionRows": []
+      },
+      "issues": [],
+      "priority": "P1",
+      "conflicts": [],
+      "specs": [],
+      "reviewStatus": "inventory_snapshot_ready",
+      "improvement": {
+        "status": "수정안 준비 완료 · 원격 반영 대기",
+        "proposedTitle": "경북 부사사과 3kg 5kg",
+        "keywords": [
+          "가정 과일",
+          "사과 간식",
+          "식후 과일"
+        ],
+        "customerHtml": "<div lang=\"ko\" style=\"max-width:860px;margin:auto;background:#faf8f1;color:#243b2e;font-family:Arial,'Malgun Gothic',sans-serif;line-height:1.65;word-break:keep-all\"><div style=\"padding:36px 24px 30px;border-bottom:1px solid #d8dfd4\"><div style=\"font-size:14px;letter-spacing:1px\">디어러스 · 경북 부사사과</div><h2 style=\"font-size:32px;line-height:1.35;margin:18px 0\">우리 집에 맞는 양,<br>중량부터 고르세요.</h2><p style=\"font-size:17px;margin:0\">경북 부사사과를 선택 중량에 맞춰 확인하세요.</p><div style=\"display:flex;flex-wrap:wrap;gap:8px;margin:22px 0\"><span style=\"display:inline-block;border:1px solid #526d58;border-radius:24px;padding:8px 22px;font-size:18px;font-weight:700\">3kg</span><span style=\"display:inline-block;border:1px solid #526d58;border-radius:24px;padding:8px 22px;font-size:18px;font-weight:700\">5kg</span></div></div><div style=\"padding:28px 24px;background:#fff\"><h3 style=\"font-size:23px;margin:0 0 18px\">선택 전에 한눈에</h3><table style=\"width:100%;border-collapse:collapse;font-size:17px\"><tbody><tr><th scope=\"row\" style=\"text-align:left;width:34%;padding:14px 8px;border-bottom:1px solid #e5e9e1;color:#526357\">산지</th><td style=\"padding:14px 8px;border-bottom:1px solid #e5e9e1;font-weight:700\">경북</td></tr><tr><th scope=\"row\" style=\"text-align:left;width:34%;padding:14px 8px;border-bottom:1px solid #e5e9e1;color:#526357\">품종</th><td style=\"padding:14px 8px;border-bottom:1px solid #e5e9e1;font-weight:700\">부사</td></tr><tr><th scope=\"row\" style=\"text-align:left;width:34%;padding:14px 8px;border-bottom:1px solid #e5e9e1;color:#526357\">선택 중량</th><td style=\"padding:14px 8px;border-bottom:1px solid #e5e9e1;font-weight:700\">3kg / 5kg</td></tr></tbody></table></div><div style=\"padding:28px 24px\"><h3 style=\"font-size:23px;margin:0 0 16px\">주문 전, 세 가지만</h3><div style=\"display:flex;gap:14px;align-items:baseline;margin:16px 0\"><strong style=\"font-size:26px;color:#7c8e76\">01</strong><p style=\"font-size:17px;margin:0\">중량별 크기와 예상 개수 안내를 확인하세요.</p></div><div style=\"display:flex;gap:14px;align-items:baseline;margin:16px 0\"><strong style=\"font-size:26px;color:#7c8e76\">02</strong><p style=\"font-size:17px;margin:0\">흠과·가정용·선물용 구분은 실제 옵션을 확인하세요.</p></div><div style=\"display:flex;gap:14px;align-items:baseline;margin:16px 0\"><strong style=\"font-size:26px;color:#7c8e76\">03</strong><p style=\"font-size:17px;margin:0\">포장 방식과 배송 안내를 확인하세요.</p></div><p style=\"font-size:14px;color:#57655b;margin-top:24px\">현재 판매가·배송비·출고일과 교환·반품 조건은 상품의 선택 옵션 및 판매자 안내를 확인해 주세요.</p></div></div>",
+        "publishAllowed": false
+      }
+    }
+  ]
+}

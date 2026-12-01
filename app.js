@@ -89,7 +89,7 @@
     return fetch(url, { cache: "no-store" }).then(function (r) {
       if (!r.ok) throw new Error("HTTP " + r.status);
       return r.json();
-    });
+    }).then(function(data){return window.ExistingProducts?ExistingProducts.prepare(data):data;});
   }
 
   function renderError(err) {
@@ -118,7 +118,7 @@
         '<span class="nav-state" style="background:' + st.color + '"></span></a>';
     }).join("");
     var radarN = radarOpenCount(d);
-    var tools = '<a class="nav-item" href="#/strategy">디어러스 성장전략</a><a class="nav-item" href="#/sourcing">소싱·원가 한도</a><div class="nav-label">도구</div><a class="nav-item" href="#/shorts">쇼츠 제작 작업실</a><a class="nav-item" href="#/automation">자동화 연결 현황</a>' +
+    var tools = '<a class="nav-item" href="#/strategy">디어러스 성장전략</a><a class="nav-item" href="#/sourcing">소싱·원가 한도</a><a class="nav-item" href="#/products">기존 판매상품 점검</a><div class="nav-label">도구</div><a class="nav-item" href="#/shorts">쇼츠 제작 작업실</a><a class="nav-item" href="#/automation">자동화 연결 현황</a>' +
       '<a class="nav-item' + (state.view === "radar" ? " is-active" : "") + '" href="#/radar">' +
       '<span class="nav-dot" style="background:#e11d48"></span><span class="nav-name">수익화 레이더</span>' +
       (radarN ? '<span class="nav-count">' + radarN + '</span>' : '') + '</a>' +
@@ -135,7 +135,7 @@
       '<a class="m-pill' + (state.view === "overview" ? " is-active" : "") + '" href="#/overview">통합</a>' +
       '<a class="m-pill' + (state.view === "radar" ? " is-active" : "") + '" href="#/radar">레이더</a>' +
       '<a class="m-pill' + (state.view === "board" ? " is-active" : "") + '" href="#/board">작업 보드</a>' +
-      '<a class="m-pill" href="#/strategy">성장전략</a><a class="m-pill" href="#/sourcing">소싱·원가</a><a class="m-pill" href="#/shorts">쇼츠 제작</a><a class="m-pill" href="./generator.html">마진 생성기</a>' +
+      '<a class="m-pill" href="#/strategy">성장전략</a><a class="m-pill" href="#/sourcing">소싱·원가</a><a class="m-pill" href="#/products">판매상품 점검</a><a class="m-pill" href="#/shorts">쇼츠 제작</a><a class="m-pill" href="./generator.html">마진 생성기</a>' +
       navChannels.map(function (ch) {
         return '<a class="m-pill' + (["channel","room","legacy"].includes(state.view) && state.channel === ch.id ? " is-active" : "") +
           '" href="#/' + esc(ch.id) + '"><span class="nav-dot" style="background:' + esc(ch.accent) + '"></span>' +
@@ -146,6 +146,7 @@
   function parseHash() {
     var h = (location.hash || "#/overview").replace(/^#\/?/, "");
     if (h === 'reports') return {view:'reports'};
+    if (h.split('?')[0] === 'products') return {view:'products'};
     if (h === 'sourcing') return {view:'sourcing'};
     if (h === 'strategy') return {view:'strategy'};
     if (h === 'shorts') return {view:'shorts'};
@@ -168,6 +169,7 @@
     if (r.view === "overview" && window.StoreRoom) {main.innerHTML=StoreRoom.overview(state.data);StoreRoom.bind(state.data);main.insertAdjacentHTML('afterbegin','<p><a class="cr-primary-btn" href="#/strategy">DearUs · 매출 목표와 사업 실행안 보기 →</a></p>');}
     else if (r.view === 'room') {main.innerHTML=StoreRoom.channel(state.data,r.id);StoreRoom.bind(state.data,r.id);if(window.CommerceRoom&&['smartstore','coupang','forest'].indexOf(r.id)>=0)CommerceRoom.mount(main,r.id,state.data);}
     else if (r.view === 'automation') main.innerHTML='<p><a class="cr-primary-btn" href="#/shorts">쇼츠 제작·자동화 작업실 열기</a></p>'+StoreRoom.automation();
+    else if (r.view === 'products') ExistingProducts.mount(main);
     else if (r.view === 'sourcing') MarginRoom.mount(main);
     else if (r.view === 'strategy') StrategyRoom.mount(main);
     else if (r.view === 'shorts') ShortsRoom.mount(main);
@@ -618,6 +620,7 @@
     var cards = sp.items.map(function (p) {
       var first = (p.channels || [])[0] || {};
       var chRows = (p.channels || []).map(function (c) {
+        if(!c.url)return '<span class="pc-ch" aria-disabled="true"><span>'+esc(c.label)+' · 판매 링크 확인 필요</span><small>관리번호 '+esc(c.sellerProductId)+'</small></span>';
         return '<a class="pc-ch" href="' + esc(c.url) + '" target="_blank" rel="noopener">' +
           '<i class="pc-dot" style="background:' + esc(CH_COLOR[c.label] || "#94a3b8") + '"></i>' +
           '<span>' + esc(c.label) + '</span><b>' + esc(c.price) + '</b><em>↗</em></a>';
