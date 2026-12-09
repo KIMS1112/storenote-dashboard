@@ -2,10 +2,10 @@
   "meta": {
     "title": "매장경영노트 수익화 파이프라인",
     "subtitle": "블로그 · 클립 · 브랜드커넥트 · 쇼핑커넥트 · 인스타 · 스레드 · 쇼츠 · 모두의 숲",
-    "updated_at": "2026-12-09T22:50:00+09:00",
-    "updated_label": "2026-12-09 22:50",
+    "updated_at": "2026-12-09T23:05:15+09:00",
+    "updated_label": "2026-12-09 23:05",
     "updated_by": "파인",
-    "data_version": 107,
+    "data_version": 109,
     "note": "이 파일(data.json)만 수정해 배포하면 웹과 폰 앱에 같은 내용이 바로 반영됩니다. 수치는 스마트스토어센터·쿠팡 윙·광고센터·블로그 통계·애드포스트 화면에서 직접 확인한 값만 담았습니다."
   },
   "kpis": [
@@ -2403,13 +2403,13 @@
     ]
   },
   "fruitAutomation": {
-    "updatedAt": "2026-12-09 22:45",
+    "updatedAt": "2026-12-09 23:05",
     "engine": {
       "script": "work/fruit_automation/sync_orders.py",
       "version": "2.0.0",
       "windowDays": 7,
       "windowLabel": "최근 7일",
-      "catalogUpdatedAt": "2026-11-28",
+      "catalogUpdatedAt": "2026-12-09",
       "skuCount": 11,
       "fees": {
         "coupang": 0.1166,
@@ -2425,8 +2425,8 @@
           "label": "쿠팡",
           "status": "blocked",
           "code": "FORBIDDEN",
-          "detail": "HTTP 403 · Your ip address 35.89.149.52 is not allowed for this request. If you need service access, please contact the Coupang seller call center. (Tel: +82-1600-9879, Email: openapisupport@coupang.com) 호출 IP 가 허용 목록에 없습니다 — 쿠팡 윙 > 판매자정보 > OpenAPI 에서 이 서버 IP 를 등록해야 조회됩니다.",
-          "checkedAt": "2026-12-09 22:45"
+          "detail": "HTTP 403 · Your ip address 34.211.52.185 is not allowed for this request. If you need service access, please contact the Coupang seller call center. (Tel: +82-1600-9879, Email: openapisupport@coupang.com) 호출 IP 가 허용 목록에 없습니다 — 쿠팡 윙 > 판매자정보 > OpenAPI 에서 이 서버 IP 를 등록해야 조회됩니다.",
+          "checkedAt": "2026-12-09 23:05"
         },
         {
           "channel": "smartstore",
@@ -2435,7 +2435,7 @@
           "status": "blocked",
           "code": "GW.IP_NOT_ALLOWED",
           "detail": "HTTP 403 · 호출이 허용되지 않은 IP입니다. 호출 IP 가 허용 목록에 없습니다 — 네이버 커머스 API 센터에서 이 서버 IP 를 등록해야 조회됩니다.",
-          "checkedAt": "2026-12-09 22:45"
+          "checkedAt": "2026-12-09 23:05"
         },
         {
           "channel": "manual",
@@ -2443,27 +2443,27 @@
           "label": "판매센터 실조회 장부",
           "status": "ok",
           "code": "local",
-          "detail": "orders_manual.json 9건 (스마트스토어 4 · 쿠팡 5)",
-          "checkedAt": "2026-12-09 22:45",
-          "orderLines": 9
+          "detail": "orders_manual.json 10건 (스마트스토어 4 · 쿠팡 6)",
+          "checkedAt": "2026-12-09 23:05",
+          "orderLines": 10
         }
       ],
       "allOk": false,
-      "orderLines": 9
+      "orderLines": 10
     },
     "kpi": {
       "month": "2026-12",
       "label": "2026년 12월",
-      "orders": 5,
-      "quantity": 5,
-      "revenue": 134500,
-      "supplyCost": 122500,
-      "fees": 15685,
-      "adSpend": 187225,
-      "netProfit": -190910,
-      "marginRate": -1.4194052044609666,
-      "avgOrderValue": 26900,
-      "matchedOrders": 5,
+      "orders": 6,
+      "quantity": 7,
+      "revenue": 148300,
+      "supplyCost": 132100,
+      "fees": 17294,
+      "adSpend": 187227,
+      "netProfit": -188321,
+      "marginRate": -1.2698651382333108,
+      "avgOrderValue": 24717,
+      "matchedOrders": 6,
       "unmatchedOrders": 0,
       "adSpendRecorded": 187225,
       "adSpendKnown": true
@@ -2475,9 +2475,9 @@
         "quantity": 5,
         "revenue": 134500,
         "supplyCost": 122500,
-        "fees": 202910,
-        "adSpend": 187225,
-        "netProfit": -190910,
+        "fees": 185490,
+        "adSpend": 169805,
+        "netProfit": -173490,
         "matchedOrders": 5,
         "cheapestSkus": [
           "논산 설향딸기 800g 특",
@@ -2500,7 +2500,7 @@
             "isCheapest": true
           }
         ],
-        "marginRate": -1.4194052044609666,
+        "marginRate": -1.2898884758364313,
         "cheapestSkuCount": 2
       },
       {
@@ -2577,6 +2577,44 @@
         "cheapestSkuCount": 1
       },
       {
+        "name": "하루팜(허브온)",
+        "orders": 1,
+        "quantity": 2,
+        "revenue": 13800,
+        "supplyCost": 9600,
+        "fees": 19031,
+        "adSpend": 17422,
+        "netProfit": -14831,
+        "matchedOrders": 1,
+        "cheapestSkus": [
+          "경북 부사사과 5kg",
+          "해남 베니하루카 꿀고구마 2kg 한입"
+        ],
+        "allSuppliers": [
+          "에코앤팜(허브온)",
+          "최고집(허브온)",
+          "팜플로우(허브온)",
+          "하루팜(허브온)",
+          "행운프레시"
+        ],
+        "supplierInfo": [
+          {
+            "sku": "경북_부사사과_5kg",
+            "skuName": "경북 부사사과 5kg",
+            "cost": 8800,
+            "isCheapest": true
+          },
+          {
+            "sku": "꿀고구마_2kg_한입",
+            "skuName": "해남 베니하루카 꿀고구마 2kg 한입",
+            "cost": 4800,
+            "isCheapest": true
+          }
+        ],
+        "marginRate": -1.0747101449275362,
+        "cheapestSkuCount": 2
+      },
+      {
         "name": "팜플로우(허브온)",
         "orders": 0,
         "quantity": 0,
@@ -2605,43 +2643,6 @@
             "sku": "꿀고구마_한입_3kg",
             "skuName": "해남 베니하루카 꿀고구마 3kg 한입",
             "cost": 5600,
-            "isCheapest": true
-          }
-        ],
-        "marginRate": 0.0,
-        "cheapestSkuCount": 2
-      },
-      {
-        "name": "하루팜(허브온)",
-        "orders": 0,
-        "quantity": 0,
-        "revenue": 0,
-        "supplyCost": 0,
-        "fees": 0,
-        "adSpend": 0,
-        "netProfit": 0,
-        "matchedOrders": 0,
-        "cheapestSkus": [
-          "경북 부사사과 5kg",
-          "해남 베니하루카 꿀고구마 2kg 한입"
-        ],
-        "allSuppliers": [
-          "에코앤팜(허브온)",
-          "최고집(허브온)",
-          "팜플로우(허브온)",
-          "하루팜(허브온)"
-        ],
-        "supplierInfo": [
-          {
-            "sku": "경북_부사사과_5kg",
-            "skuName": "경북 부사사과 5kg",
-            "cost": 8800,
-            "isCheapest": true
-          },
-          {
-            "sku": "꿀고구마_2kg_한입",
-            "skuName": "해남 베니하루카 꿀고구마 2kg 한입",
-            "cost": 4300,
             "isCheapest": true
           }
         ],
@@ -3203,31 +3204,39 @@
           "2kg"
         ],
         "cheapest": "하루팜(허브온)",
-        "cheapestCost": 4300,
-        "priceGap": 500,
+        "cheapestCost": 4800,
+        "priceGap": 200,
         "suppliers": [
           {
             "name": "하루팜(허브온)",
-            "cost": 4300,
-            "note": "특가 꿀고구마 한입 2kg (일반 한입 5,400·중 5,200) · 3개 이상부터 수량별 배송비",
+            "cost": 4800,
+            "note": "특가 꿀고구마 한입 2kg 4,800(일반 한입 5,500·못난이 4,800) — 12/9 밤 계정 엑셀 실측, 배송비 정책 '수량별'(1개 0원·2개 이상 별도 확인 필요)·제주 +4,000/도서 +8,000·발주마감 9:30",
             "shipping": "포함",
-            "verifiedAt": "2026-11-26",
+            "verifiedAt": "2026-12-09",
             "isCheapest": true
           },
           {
             "name": "팜플로우(허브온)",
-            "cost": 4800,
-            "note": "꿀고구마 한입 2kg (4,704→4,800, 중상 6,300)",
+            "cost": 5000,
+            "note": "꿀고구마 2kg 한입 5,000(호풍미 4,800) — 12/9 밤 계정 엑셀 실측, 배송비 무료·제주 +3,000/도서 +7,000·발주마감 09:30",
             "shipping": "포함",
-            "verifiedAt": "2026-11-26",
+            "verifiedAt": "2026-12-09",
             "isCheapest": false
           },
           {
             "name": "최고집(허브온)",
-            "cost": 4950,
-            "note": "꿀밤고구마(비세척) 2kg 한입 4,950 (해남 햇 꿀고구마 한입 2kg은 5,600)",
+            "cost": 5600,
+            "note": "[제휴B] 해남 햇 꿀고구마 한입 2kg 5,600(꿀밤고구마 상품은 검색 결과 없음) — 12/9 밤 로그인 실측, 무료배송·롯데택배·발주마감 09:00. 공지: 고구마류 주문폭주로 5일 내 출고 지연",
             "shipping": "포함",
-            "verifiedAt": "2026-11-26",
+            "verifiedAt": "2026-12-09",
+            "isCheapest": false
+          },
+          {
+            "name": "행운프레시",
+            "cost": 6000,
+            "note": "베니하루카 꿀고구마 (50g미만) 한입 2kg 6,000 — 12/9 밤 luckyfresh 실측, 무료배송·제주/도서 불가·발주마감 09:30·수령 24시간 내 사진 3장 부분환불",
+            "shipping": "포함",
+            "verifiedAt": "2026-12-09",
             "isCheapest": false
           }
         ],
@@ -3258,13 +3267,27 @@
         "quantity": 5,
         "revenue": 134500,
         "supplyCost": 122500,
-        "fees": 202910,
+        "fees": 185490,
         "adSpend": 0,
-        "netProfit": -190910,
+        "netProfit": -173490,
         "matchedOrders": 0,
         "skuName": "논산 설향딸기 800g 상",
         "supplier": "캄므",
-        "marginRate": -1.4194052044609666
+        "marginRate": -1.2898884758364313
+      },
+      {
+        "name": "꿀고구마_2kg_한입",
+        "orders": 1,
+        "quantity": 2,
+        "revenue": 13800,
+        "supplyCost": 9600,
+        "fees": 19031,
+        "adSpend": 0,
+        "netProfit": -14831,
+        "matchedOrders": 0,
+        "skuName": "해남 베니하루카 꿀고구마 2kg 한입",
+        "supplier": "하루팜(허브온)",
+        "marginRate": -1.0747101449275362
       }
     ],
     "simulation": [
@@ -3633,13 +3656,13 @@
         "feeRate": 0.1166,
         "fee": 805,
         "supplier": "하루팜(허브온)",
-        "supplyCost": 4300,
-        "supplierCount": 3,
+        "supplyCost": 4800,
+        "supplierCount": 4,
         "adRate": 0.0,
         "adCost": 0,
-        "netProfit": 1795,
-        "marginRate": 0.26014492753623186,
-        "breakevenRoas": 3.8440111420612815,
+        "netProfit": 1295,
+        "marginRate": 0.18768115942028984,
+        "breakevenRoas": 5.328185328185328,
         "isLoss": false
       },
       {
@@ -3655,13 +3678,13 @@
         "feeRate": 0.0563,
         "fee": 388,
         "supplier": "하루팜(허브온)",
-        "supplyCost": 4300,
-        "supplierCount": 3,
+        "supplyCost": 4800,
+        "supplierCount": 4,
         "adRate": 0.0,
         "adCost": 0,
-        "netProfit": 2212,
-        "marginRate": 0.32057971014492753,
-        "breakevenRoas": 3.119349005424955,
+        "netProfit": 1712,
+        "marginRate": 0.24811594202898551,
+        "breakevenRoas": 4.030373831775701,
         "isLoss": false
       },
       {
@@ -3756,18 +3779,18 @@
     "monthly": [
       {
         "name": "2026-12",
-        "orders": 5,
-        "quantity": 5,
-        "revenue": 134500,
-        "supplyCost": 122500,
-        "fees": 202910,
-        "adSpend": 187225,
-        "netProfit": -190910,
+        "orders": 6,
+        "quantity": 7,
+        "revenue": 148300,
+        "supplyCost": 132100,
+        "fees": 204521,
+        "adSpend": 187227,
+        "netProfit": -188321,
         "matchedOrders": 0,
         "channels": {
-          "coupang": 5
+          "coupang": 6
         },
-        "marginRate": -1.4194052044609666
+        "marginRate": -1.2698651382333108
       },
       {
         "name": "2026-11",
@@ -3787,6 +3810,29 @@
     ],
     "recentOrders": [
       {
+        "orderLine": "6104815500171--",
+        "channel": "coupang",
+        "channelLabel": "쿠팡",
+        "orderedAt": "2026-12-09T22:40:10+09:00",
+        "orderedLabel": "2026-12-09 22:40",
+        "productName": "해남 꿀고구마 베니하루카 산지직송 달콤한 햇고구마",
+        "optionName": "2kg 한입",
+        "quantity": 2,
+        "unitPrice": 6900,
+        "goodsAmount": 13800,
+        "shippingFee": 0,
+        "fee": 1609,
+        "supplyCost": 9600,
+        "supplier": "하루팜(허브온)",
+        "skuName": "해남 베니하루카 꿀고구마 2kg 한입",
+        "netProfit": -14831,
+        "marginRate": -1.0747101449275362,
+        "matched": true,
+        "matchNote": "최저가 도매처 자동 매칭",
+        "status": "결제완료",
+        "source": "manual"
+      },
+      {
         "orderLine": "23104765092267--",
         "channel": "coupang",
         "channelLabel": "쿠팡",
@@ -3802,8 +3848,8 @@
         "supplyCost": 24500,
         "supplier": "캄므",
         "skuName": "논산 설향딸기 800g 상",
-        "netProfit": -38182,
-        "marginRate": -1.4194052044609666,
+        "netProfit": -34698,
+        "marginRate": -1.2898884758364313,
         "matched": true,
         "matchNote": "최저가 도매처 자동 매칭",
         "status": "배송지시",
@@ -3825,8 +3871,8 @@
         "supplyCost": 24500,
         "supplier": "캄므",
         "skuName": "논산 설향딸기 800g 상",
-        "netProfit": -38182,
-        "marginRate": -1.4194052044609666,
+        "netProfit": -34698,
+        "marginRate": -1.2898884758364313,
         "matched": true,
         "matchNote": "최저가 도매처 자동 매칭",
         "status": "배송완료",
@@ -3848,8 +3894,8 @@
         "supplyCost": 24500,
         "supplier": "캄므",
         "skuName": "논산 설향딸기 800g 상",
-        "netProfit": -38182,
-        "marginRate": -1.4194052044609666,
+        "netProfit": -34698,
+        "marginRate": -1.2898884758364313,
         "matched": true,
         "matchNote": "최저가 도매처 자동 매칭",
         "status": "배송완료",
@@ -3871,8 +3917,8 @@
         "supplyCost": 24500,
         "supplier": "캄므",
         "skuName": "논산 설향딸기 800g 상",
-        "netProfit": -38182,
-        "marginRate": -1.4194052044609666,
+        "netProfit": -34698,
+        "marginRate": -1.2898884758364313,
         "matched": true,
         "matchNote": "최저가 도매처 자동 매칭",
         "status": "배송완료",
@@ -3894,8 +3940,8 @@
         "supplyCost": 24500,
         "supplier": "캄므",
         "skuName": "논산 설향딸기 800g 상",
-        "netProfit": -38182,
-        "marginRate": -1.4194052044609666,
+        "netProfit": -34698,
+        "marginRate": -1.2898884758364313,
         "matched": true,
         "matchNote": "최저가 도매처 자동 매칭",
         "status": "배송완료",
@@ -4013,7 +4059,7 @@
     },
     "pending": [],
     "notes": [
-      "주문 수집 API 2곳이 응답하지 않아 이번 집계는 9건입니다. 막힌 사유는 연동 상태에 그대로 적었습니다."
+      "주문 수집 API 2곳이 응답하지 않아 이번 집계는 10건입니다. 막힌 사유는 연동 상태에 그대로 적었습니다."
     ]
   },
   "coupang_ads": {
