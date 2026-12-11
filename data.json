@@ -2,10 +2,10 @@
   "meta": {
     "title": "매장경영노트 수익화 파이프라인",
     "subtitle": "블로그 · 클립 · 브랜드커넥트 · 쇼핑커넥트 · 인스타 · 스레드 · 쇼츠 · 모두의 숲",
-    "updated_at": "2026-12-11T10:50:00+09:00",
-    "updated_label": "2026-12-11 10:50",
+    "updated_at": "2026-12-11T13:36:58+09:00",
+    "updated_label": "2026-12-11 13:36",
     "updated_by": "파인",
-    "data_version": 118,
+    "data_version": 119,
     "note": "이 파일(data.json)만 수정해 배포하면 웹과 폰 앱에 같은 내용이 바로 반영됩니다. 수치는 스마트스토어센터·쿠팡 윙·광고센터·블로그 통계·애드포스트 화면에서 직접 확인한 값만 담았습니다."
   },
   "kpis": [
@@ -1066,7 +1066,7 @@
           "label": "오늘 신규 주문",
           "value": "0",
           "unit": "건",
-          "note": "과일 자동화 엔진 집계 · 스마트스토어 0 · 쿠팡 0 (10:46 엔진 실행)"
+          "note": "과일 자동화 엔진 집계 · 스마트스토어 0 · 쿠팡 0 (13:36 엔진 실행)"
         },
         {
           "label": "누적 매출",
@@ -2385,7 +2385,7 @@
     ]
   },
   "fruitAutomation": {
-    "updatedAt": "2026-12-11 10:46",
+    "updatedAt": "2026-12-11 13:36",
     "engine": {
       "script": "work/fruit_automation/sync_orders.py",
       "version": "2.0.0",
@@ -2408,7 +2408,7 @@
           "status": "ok",
           "code": "skipped",
           "detail": "장부·카탈로그만으로 계산했습니다",
-          "checkedAt": "2026-12-11 10:46"
+          "checkedAt": "2026-12-11 13:36"
         },
         {
           "channel": "manual",
@@ -2417,7 +2417,7 @@
           "status": "ok",
           "code": "local",
           "detail": "orders_manual.json 10건 (스마트스토어 4 · 쿠팡 6)",
-          "checkedAt": "2026-12-11 10:46",
+          "checkedAt": "2026-12-11 13:36",
           "orderLines": 10
         }
       ],
